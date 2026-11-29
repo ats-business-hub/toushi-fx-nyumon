@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>株の「ストップ高・ストップ安」と値幅制限。注文が約定しないとき、比例配分になるときに確認すること｜はじめての投資・FX入門</title>
+  <meta name="description" content="日本の取引所の株式には、1日に動ける値段の幅（値幅制限）が決められており、上限・下限に達した状態をストップ高・ストップ安と呼びます。値幅制限の仕組み、ストップ高・安で注文が約定しにくい理由、比例配分（ストップ配分）、持っている株が連日ストップ安になったときの注意を整理します。投資の利益や約定は保証しません。">
+  <meta name="robots" content="index,follow">
+  <meta property="og:title" content="株の「ストップ高・ストップ安」と値幅制限。注文が約定しないとき、比例配分になるときに確認すること｜はじめての投資・FX入門">
+  <meta property="og:description" content="日本の取引所の株式には、1日に動ける値段の幅（値幅制限）が決められており、上限・下限に達した状態をストップ高・ストップ安と呼びます。値幅制限の仕組み、ストップ高・安で注文が約定しにくい理由、比例配分（ストップ配分）、持っている株が連日ストップ安になったときの注意を整理します。投資の利益や約定は保証しません。">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://ats-business-hub.github.io/toushi-fx-nyumon/articles/neshaba-seigen-stop/">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-desktop">
+      <div class="header-inner">
+        <a class="brand" href="../../">
+          <span class="mark">投</span>
+          <span class="brand-text">
+            <span class="brand-name">はじめての投資・FX入門</span>
+            <span class="brand-tag">仕組みとリスクを先に整理する</span>
+          </span>
+        </a>
+        <label class="nav-toggle" for="nav-check" aria-label="メニューを開く"><span></span></label>
+      </div>
+      <input type="checkbox" id="nav-check">
+      <nav class="site-nav" aria-label="主要">
+        <ul>
+          <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/nisa/">新NISAの基礎</a></li>
+          <li><a href="../../categories/stock/">株と口座</a></li>
+          <li><a href="../../categories/fx/">FX</a></li>
+          <li><a href="../../categories/risk-tax/">リスクと税金</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  
+  <main>
+    <article class="wrap">
+      <header class="article-header measure">
+        <nav class="crumbs" aria-label="パンくず"><a href="../../">トップ</a> ／ <a href="../../categories/stock/">株と口座</a> ／ 株の「ストップ高・ストップ安」と値幅制限。注文が約定しないとき、比例配分になるときに確認すること</nav>
+        <p class="kicker">株と口座</p>
+        <h1>株の「ストップ高・ストップ安」と値幅制限。注文が約定しないとき、比例配分になるときに確認すること</h1>
+        <p class="meta">公開日（サイト原稿）：2026-11-29　記述の基準日：2026-11-29</p>
+      </header>
+      <div class="measure">
+        <p class="pr-notice"><strong>広告（PR）について。</strong>本記事には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）リンクが含まれます。リンク経由で申し込みや利用があった場合、運営者が紹介料を受け取ることがあります。リンクはテキストのみです。就職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。各サービスの対象条件・成果地点・料金は、申し込み前に公式ページで確認してください。</p>
+        <div class="article-body">
+<p class="next-step-jump"><a href="#next-step">▶ 比べる点と窓口の例は「次のステップ」へ（広告を含みます）</a></p>
+          <p>株のニュースで「ストップ高」「ストップ安」という言葉を見かけることがあります。決算発表や大きなニュースのあとに、株価が一気に動いて、その日の上限や下限に張り付いた状態のことです。持っている株がストップ安になると、「売りたいのに売れない」という場面も起こります。</p>
+<p>この記事は、日本の取引所の値幅制限と、ストップ高・ストップ安のときに注文がどう扱われるかを整理したものです。具体的な値幅や制度の細かい条件は、日本取引所グループ（JPX）の公式案内と、利用している証券会社の説明で確認してください。特定の銘柄や取引の推奨ではありません。投資の利益や、注文の約定は保証できません。</p>
+<h2>値幅制限とは</h2>
+<p>日本の取引所では、株価が1日に極端に動きすぎないように、前の日の終値などを基準にして、その日に動ける値段の幅が決められています。これを値幅制限（制限値幅）と呼びます。</p>
+<table>
+<thead>
+<tr>
+<th>用語</th>
+<th>意味</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>基準値段</td>
+<td>その日の値幅の基準になる値段。通常は前の営業日の終値</td>
+</tr>
+<tr>
+<td>制限値幅</td>
+<td>基準値段から上下に動ける幅。基準値段の価格帯ごとに決まっている</td>
+</tr>
+<tr>
+<td>ストップ高</td>
+<td>制限値幅の上限まで上がった状態</td>
+</tr>
+<tr>
+<td>ストップ安</td>
+<td>制限値幅の下限まで下がった状態</td>
+</tr>
+</tbody>
+</table>
+<p>制限値幅は、株価の水準が高いほど金額として大きくなる段階的な表になっています。具体的な幅は、JPXの「制限値幅」の案内で確認してください。一定の条件では、制限値幅が拡大される仕組みもあります。</p>
+<h2>ストップ高・ストップ安で、注文が約定しにくい理由</h2>
+<p>ストップ安の値段より下では売買できないため、売りたい人が多く、買いたい人が少ないと、売り注文が成立しないまま残ります。ストップ高の場合は、その逆で買い注文が成立しにくくなります。</p>
+<ul>
+<li>成行の注文でも、制限値幅の外の値段では約定しない</li>
+<li>売買が成立しないまま、その日の取引が終わることがある</li>
+<li>次の営業日に、また大きく動いて始まることがある</li>
+</ul>
+<p>注文の種類ごとの約定の考え方は、<a href="../../articles/chumon-shurui/">株式の注文種類（成行・指値・逆指値）と、約定しないときに見ること</a>で整理しています。</p>
+<h2>比例配分（ストップ配分）</h2>
+<p>ストップ高・ストップ安のまま、その日の取引の終わり（大引け）を迎え、注文が大きく偏っている場合、取引所の決まりに従って、ストップの値段で、注文を出した証券会社ごとに株数を割り当てる「比例配分」が行われることがあります。</p>
+<ul>
+<li>比例配分の対象になる注文の条件（いつまでに出した注文か、注文の種類など）は、証券会社によって違う</li>
+<li>証券会社に割り当てられた株数を、さらに顧客に割り当てる方法（抽選など）も、証券会社ごとに決まっている</li>
+<li>割り当てられなかった注文は、約定しない</li>
+</ul>
+<p>比例配分の対象になる注文の出し方は、利用している証券会社の案内で確認してください。</p>
+<h2>持っている株がストップ安になったとき</h2>
+<ul>
+<li><strong>売り注文が約定しないことがある。</strong> 翌日以降も売れない状態が続くことがある</li>
+<li><strong>信用取引の場合。</strong> 損失が膨らみ、追加の保証金（追証）が必要になることがある。信用取引の仕組みは、<a href="../../articles/shinyo-torihiki-chui/">信用取引を始める前に知っておく、保証金と追証の考え方</a>を見てください</li>
+<li><strong>情報の確認。</strong> 会社の適時開示（決算短信やニュースリリース）で、何が起きたかを確認する</li>
+</ul>
+<p>ストップ安の理由や、その後の値動きは予測できません。慌てて判断する前に、自分の資金の状況と、ほかの資産への影響を確認してください。</p>
+<h2>値幅制限がない取引</h2>
+<p>値幅制限は、日本の取引所の株式についての仕組みです。米国の株式市場など、海外の市場では、ルールが違います。海外の株を取引する場合は、その市場のルールと、証券会社の説明を確認してください。</p>
+<h2>公式の説明を確認する窓口の例</h2>
+<p>注文の種類や、比例配分の対象になる注文の条件を、公式サイトで確認する窓口の一例として、<a href="https://px.a8.net/svt/ejp?a8mat=4BGO4J+EBLHQQ+3XCC+5YJRM" target="_blank" rel="sponsored nofollow noopener noreferrer">松井証券</a>、<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCL+325AS2+1WP2+15QP82" target="_blank" rel="sponsored nofollow noopener noreferrer">DMM株</a>があります。注文の受け付け方や、比例配分の割り当て方法は、会社と時期によって違います（最新の内容は<span class="unverified">未確認</span>）。証券会社が金融商品取引業者として登録されているかは、金融庁の登録業者一覧で確認できます。特定の会社を勧めるものではなく、約定や投資の利益は保証できません。最新の手数料・条件は公式サイトでご確認ください。</p>
+<h2>よくある質問</h2>
+<p><strong>ストップ高の株を買えば、翌日も上がりますか。</strong> 翌日の値動きは予測できません。大きく上がったあとに、大きく下がることもあります。</p>
+<p><strong>ストップ安のときに成行で売り注文を出せば、必ず売れますか。</strong> 必ず売れるとは限りません。買い注文が少ないと、成立しないまま取引が終わることがあります。</p>
+<p><strong>比例配分では、注文を早く出した人が優先されますか。</strong> 割り当ての方法は証券会社によって違います。先着ではなく抽選などで割り当てる会社もあるため、利用している証券会社の案内を確認してください。</p>
+<p><strong>制限値幅は、毎日同じですか。</strong> 基準値段が変われば、その日の制限値幅も変わります。拡大される条件もあるため、JPXの案内で確認してください。</p>
+<h2>まとめ</h2>
+<ul>
+<li>日本の取引所の株には、1日に動ける値段の幅（値幅制限）がある</li>
+<li>上限・下限に達した状態がストップ高・ストップ安</li>
+<li>ストップ高・安では注文が約定しにくく、大引けで比例配分になることがある</li>
+<li>比例配分の対象と割り当て方は、証券会社ごとに確認する</li>
+<li>最新の制度は、JPXと証券会社の公式案内でご確認ください</li>
+</ul>
+<section class="next-step" id="next-step">
+<h2>次のステップ：公式ページで確認する</h2>
+<p><strong>広告（PR）。</strong>公式案内や関連する本を確認する窓口の一例として、<a href="https://px.a8.net/svt/ejp?a8mat=4BGO4J+EBLHQQ+3XCC+5YJRM" target="_blank" rel="sponsored nofollow noopener noreferrer">松井証券</a>、<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCL+325AS2+1WP2+15QP82" target="_blank" rel="sponsored nofollow noopener noreferrer">DMM株</a>があります。推奨ではありません。投資の利益、元本の保全、税負担の軽減は保証しません。最新情報は公式サイトでご確認ください。</p>
+<p>関連する確認は、<a href="../../articles/chumon-shurui/">株式の注文種類（成行・指値・逆指値）と、約定しないときに見ること</a>、<a href="../../articles/kabu-tesuryo-ukewatashi/">株の売買手数料と、約定代金・受渡代金の違い。注文の前に料金プランと受渡日を確認する</a>、<a href="../../articles/shinyo-torihiki-chui/">信用取引を始める前に知っておく、保証金と追証の考え方</a>も見てください。</p>
+</section>
+
+        </div>
+        <p class="article-endnote">本記事は一般的な情報提供です。税務助言、投資助言、特定の商品・業者・求人の推奨ではありません。制度やサービス内容は変わることがあります。最新の公式情報を確認してください。確認できていない事項は「未確認」と表示しています。就職、収入、税負担の軽減、投資の利益、最安値などは保証できません。</p>
+        <section class="related"><h2>関連する記事</h2><ul><li><a href="../../articles/koza-kaisetsu-honnin/">証券口座を開く前に確認する、本人確認とマイナンバーの扱い</a></li><li><a href="../../articles/koza-heiyo-kangaekata/">特定口座・一般口座・NISA口座を併用するときの整理</a></li><li><a href="../../articles/chumon-shurui/">株式の注文種類（成行・指値・逆指値）と、約定しないときに見ること</a></li><li><a href="../../articles/shinyo-torihiki-chui/">信用取引を始める前に知っておく、保証金と追証の考え方</a></li></ul></section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul class="footer-nav">
+        <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/nisa/">新NISAの基礎</a></li>
+          <li><a href="../../categories/stock/">株と口座</a></li>
+          <li><a href="../../categories/fx/">FX</a></li>
+          <li><a href="../../categories/risk-tax/">リスクと税金</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+      </ul>
+      <nav class="sister-sites" aria-label="姉妹サイト">
+        <h2>姉妹サイト</h2>
+        <ul>
+        <li><a href="https://ats-business-hub.github.io/jitsumu-guide/">BON ZAM SHIBA｜働く人の実務ガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/travel-yoyaku-guide/">旅の予約ノート</a></li>
+        <li><a href="https://jobs.agtwn.com/">IT転職・社内SEガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/hikari-kaisen-guide/">光回線の申し込み前ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/hoken-sodan-guide/">保険相談の確認ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/online-school-guide/">オンラインスクールの申し込み前ノート</a></li>
+        </ul>
+      </nav>
+      <p>運営：BON ZAM SHIBA　｜　仕組みとリスクを先に整理する</p>
+      <p>記事内のリンクの一部には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）が含まれます。詳細は「プライバシー・広告」をご覧ください。</p>
+      <p>就職、転職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。制度や各サービスの条件は公式情報で確認してください。確認できていない事項は「未確認」と表示します。</p>
+      <p class="small">© 2026 BON ZAM SHIBA</p>
+    </div>
+  </footer>
+</body>
+</html>
