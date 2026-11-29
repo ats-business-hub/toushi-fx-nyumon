@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EA（自動売買）とは？有名なFX手法をルール化した参考ツールMethodKitの紹介｜はじめての投資・FX入門</title>
+  <meta name="description" content="EA（自動売買）の仕組みとバックテストの限界を整理し、運営者が販売するMethodKit（よく知られたFX手法をルール化した参考用のツール）を紹介します。店頭FXは元本も利益も保証されず、証拠金を上回る損失があり得ます。特定の商品の購入を勧めるものではありません。">
+  <meta name="robots" content="index,follow">
+  <meta property="og:title" content="EA（自動売買）とは？有名なFX手法をルール化した参考ツールMethodKitの紹介｜はじめての投資・FX入門">
+  <meta property="og:description" content="EA（自動売買）の仕組みとバックテストの限界を整理し、運営者が販売するMethodKit（よく知られたFX手法をルール化した参考用のツール）を紹介します。店頭FXは元本も利益も保証されず、証拠金を上回る損失があり得ます。特定の商品の購入を勧めるものではありません。">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://ats-business-hub.github.io/toushi-fx-nyumon/articles/fx-ea-methodkit/">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <!-- seo-inject:start -->
+  <meta property="og:url" content="https://ats-business-hub.github.io/toushi-fx-nyumon/articles/fx-ea-methodkit/">
+  <meta property="og:site_name" content="はじめての投資・FX入門">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://ats-business-hub.github.io/toushi-fx-nyumon/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "はじめての投資・FX入門", "item": "https://ats-business-hub.github.io/toushi-fx-nyumon/"}, {"@type": "ListItem", "position": 2, "name": "FX", "item": "https://ats-business-hub.github.io/toushi-fx-nyumon/categories/fx/"}, {"@type": "ListItem", "position": 3, "name": "EA（自動売買）とは？有名なFX手法をルール化した参考ツールMethodKitの紹介", "item": "https://ats-business-hub.github.io/toushi-fx-nyumon/articles/fx-ea-methodkit/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "EA（自動売買）とは？有名なFX手法をルール化した参考ツールMethodKitの紹介", "description": "EA（自動売買）の仕組みとバックテストの限界を整理し、運営者が販売するMethodKit（よく知られたFX手法をルール化した参考用のツール）を紹介します。店頭FXは元本も利益も保証されず、証拠金を上回る損失があり得ます。特定の商品の購入を勧めるものではありません。", "inLanguage": "ja", "mainEntityOfPage": "https://ats-business-hub.github.io/toushi-fx-nyumon/articles/fx-ea-methodkit/", "author": {"@type": "Organization", "name": "はじめての投資・FX入門", "url": "https://ats-business-hub.github.io/toushi-fx-nyumon/"}, "publisher": {"@type": "Organization", "name": "はじめての投資・FX入門", "url": "https://ats-business-hub.github.io/toushi-fx-nyumon/"}, "datePublished": "2026-11-29", "dateModified": "2026-11-29", "image": "https://ats-business-hub.github.io/toushi-fx-nyumon/ogp.png"}</script>
+  <!-- seo-inject:end -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-desktop">
+      <div class="header-inner">
+        <a class="brand" href="../../">
+          <span class="mark">投</span>
+          <span class="brand-text">
+            <span class="brand-name">はじめての投資・FX入門</span>
+            <span class="brand-tag">仕組みとリスクを先に整理する</span>
+          </span>
+        </a>
+        <label class="nav-toggle" for="nav-check" aria-label="メニューを開く"><span></span></label>
+      </div>
+      <input type="checkbox" id="nav-check">
+      <nav class="site-nav" aria-label="主要">
+        <ul>
+          <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/nisa/">新NISAの基礎</a></li>
+          <li><a href="../../categories/stock/">株と口座</a></li>
+          <li><a href="../../categories/fx/">FX</a></li>
+          <li><a href="../../categories/risk-tax/">リスクと税金</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="wrap">
+      <header class="article-header measure">
+        <nav class="crumbs" aria-label="パンくず"><a href="../../">トップ</a> ／ <a href="../../categories/fx/">FX</a> ／ EA（自動売買）とは？有名なFX手法をルール化した参考ツールMethodKitの紹介</nav>
+        <p class="kicker">FX</p>
+        <h1>EA（自動売買）とは？有名なFX手法をルール化した参考ツールMethodKitの紹介</h1>
+        <p class="meta">公開日（サイト原稿）：2026-11-29　記述の基準日：2026-11-29</p>
+      </header>
+      <div class="measure">
+        <p class="pr-notice"><strong>広告（PR）。</strong>本記事で紹介するMethodKitは、運営者が販売している商品です。リンク経由で購入があった場合、その売上は運営者の収入になります。特定の商品の購入や、いま買う・いま売るといった判断を勧めるものではありません。店頭FXは、元本も利益も保証されず、証拠金を上回る損失が出ることがあります。</p>
+        <div class="article-body">
+          <p>この記事では、EA（自動売買）の仕組みとバックテストの限界を整理したうえで、運営者が作成したEA集「MethodKit」を紹介します。</p>
+          <p>店頭FXは、少ない証拠金で大きな建玉を持てる一方、証拠金を上回る損失が出ることがあり、元本も利益も保証されない取引です。EAを使っても、この点は変わりません。本記事は一般的な情報提供であり、個別の投資判断を助言するものではありません。</p>
+
+          <h2>EA（自動売買）とは</h2>
+          <h3>MetaTraderでの位置づけ</h3>
+          <p>EA（エキスパートアドバイザー）は、MT5やMT4の上で、決めたルールに従って発注や決済などを自動で行うプログラムです。</p>
+          <p>使うには、EAをチャートに取り付け、ターミナルで自動売買を許可します。</p>
+          <p>EAは、ルールに書かれていない状況（急変、通信の切断、ブローカー側の条件変更など）を自分で判断してはくれません。</p>
+
+          <h3>バックテスト（ストラテジーテスター）の限界</h3>
+          <p>MetaTraderの「ストラテジーテスター」では、過去のデータでEAの動きを確認できます。ただし限界があります。</p>
+          <ul>
+            <li><strong>ティック生成の方式で精度が変わる</strong>：「始値のみ」「1分足OHLC」「全ティック」「リアルティック」などで結果が変わります。</li>
+            <li><strong>スプレッドや約定はシミュレーション</strong>：ライブ口座での約定やスリッページと同じになるとは限りません。</li>
+          </ul>
+          <p>過去の結果は将来の結果を保証するものではありません。約定のずれについては「<a href="../../articles/fx-slippage-yakujo/">スリッページと約定の仕組み</a>」でも整理しています。</p>
+
+          <h2>MethodKitとは</h2>
+          <p>MethodKitは、よく知られたテクニカル分析の考え方をルールとして書いた、MT4・MT5向けのEA集です。ソースは両プラットフォーム向けにありますが、2026年11月29日に確認したMQL5マーケットの商品ページは、いずれもMT5のエキスパートとして掲載されていました。無料デモの案内もMetaTrader 5向けです。同じ商品IDのMT4向けマーケット掲載は確認できていません。</p>
+          <ul>
+            <li><strong>参考用のツール</strong>：利益を約束するものではありません。</li>
+            <li><strong>売り切りの商品</strong>：個別の助言、シグナルの配信、設定の代行は行いません。2026年11月29日の各商品ページでは、レンタルの案内は表示されていませんでした。</li>
+            <li><strong>判断は利用者のもの</strong>：売買の判断と、その結果生じる損失は読者ご自身にあります。</li>
+          </ul>
+          <p>ドンチャン、ボリンジャーバンド、パラボリックSAR、スーパートレンド、一目均衡表などの手法名は、<strong>よく知られた考え方を参考にした</strong>という意味で使っています。いずれも<strong>公式の製品・監修・提携ではありません</strong>。ボリンジャーバンドは登録商標として扱われています（MetaTraderヘルプでも®付き）。</p>
+          <p>同じ販売者の出品は、<a href="https://www.mql5.com/ja/users/atsushi999/seller" target="_blank" rel="noopener">MQL5の販売者ページ（Atsushi Oda / atsushi999）</a>でも確認できます。MethodKitには、本記事で扱わないEAもあります。</p>
+
+          <h2>手法の一覧</h2>
+          <p>ここでは次の11本に絞って紹介します。数値は<strong>既定値</strong>であり、推奨する設定ではありません。括弧内はマジックナンバーです。各名称のリンクは、2026年11月29日に公開中と確認したMQL5の商品ページです。</p>
+
+          <h3>トレンド系</h3>
+          <ul>
+            <li><strong><a href="https://www.mql5.com/ja/market/product/212065" target="_blank" rel="noopener">MethodKit MA Cross</a>（MK_MACross、7701001）</strong>：確定足で、短期と長期の移動平均のクロスを見ます。既定はEMA 20と50です。逆クロスか損切りで決済します。既定の損切りはATR×2、利確は既定でオフです。</li>
+            <li><strong><a href="https://www.mql5.com/ja/market/product/212146" target="_blank" rel="noopener">MethodKit Parabolic SAR</a>（MK_ParabolicSAR、7701003）</strong>：既定はステップ0.02、最大0.2です。SARが反対側に移ったら建て、SARの水準を損切りにします（予備はATR）。</li>
+            <li><strong><a href="https://www.mql5.com/ja/market/product/212147" target="_blank" rel="noopener">MethodKit Supertrend</a>（MK_Supertrend、7701007）</strong>：EAの中で計算します。中央値にATR(10)×3.0を足し引きする、一般的に紹介されている形です。向きが変わったら建て、その線を損切りにします（予備はATR）。外部のインジケータファイルは不要です。公式の実装ではありません。</li>
+            <li><strong><a href="https://www.mql5.com/ja/market/product/212148" target="_blank" rel="noopener">MethodKit Ichimoku Cloud Breakout</a>（MK_IchimokuCloud、7701004）</strong>：EAの中で計算します。既定は転換線9、基準線26、先行スパンB 52です。終値が初めて雲を抜けたら建て、基準線割れか損切りで決済します。損切りは雲の反対側です（予備はATR）。公式の実装ではありません。</li>
+          </ul>
+
+          <h3>ブレイクアウト系</h3>
+          <ul>
+            <li><strong><a href="https://www.mql5.com/ja/market/product/212087" target="_blank" rel="noopener">MethodKit Donchian Breakout</a>（MK_DonchianBreakout、7702001）</strong>：直前20本（今の確定足は含めません）の高値・安値を、終値が初めて抜けたら建てます。決済は短いチャネル（既定10本）か損切りです。既定の損切りはATR×2です。いわゆるドンチャン・チャネルの一般的な形を参考にした実装であり、考案者の公式のルールそのものではありません。</li>
+            <li><strong><a href="https://www.mql5.com/ja/market/product/212090" target="_blank" rel="noopener">MethodKit Tokyo Range Breakout</a>（MK_TokyoRangeBreakout、7702002）</strong>：既定は9:00〜15:00（日本時間）のレンジ抜けで、その日1回まで。損切りはレンジの反対側、利確は既定1R、決済は既定23:30（日本時間）です。これはEAの既定値で、東京市場の公式な取引時間ではありません。</li>
+            <li><strong><a href="https://www.mql5.com/ja/market/product/212091" target="_blank" rel="noopener">MethodKit London Range Breakout</a>（MK_LondonRangeBreakout、7702003）</strong>：既定はロンドン時間0:00〜7:00のレンジ抜け（欧州の夏時間に対応）で、その日1回まで。決済は既定でロンドン時間16:30です。これも市場の公式な時間ではありません。</li>
+            <li><strong><a href="https://www.mql5.com/ja/market/product/212150" target="_blank" rel="noopener">MethodKit Previous Day Breakout</a>（MK_PrevDayBreakout、7702004）</strong>：前日（サーバー日）の高値・安値抜けで、既定のエントリー時間はサーバー時刻1:00〜22:00、1日1回です。窓開けの日は見送ります。損切りは前日の反対側、利確は既定1R。日末の決済は既定オン（サーバー日の終わり付近、または翌サーバー日）です。</li>
+          </ul>
+
+          <h3>逆張り系</h3>
+          <ul>
+            <li><strong><a href="https://www.mql5.com/ja/market/product/212089" target="_blank" rel="noopener">MethodKit Bollinger Reversion</a>（MK_BollingerReversion、7703001）</strong>：バンドは既定で期間20、偏差2.0です。価格がバンドの外側で引けたあと内側に戻ったら建て、中心線か損切りで決済します。既定の損切りはATR×2.5です。ADXによるフィルターも選べます（既定はオフ）。逆張りは長いトレンドで不利になりやすい点に注意が必要です。</li>
+            <li><strong><a href="https://www.mql5.com/ja/market/product/212149" target="_blank" rel="noopener">MethodKit RSI Reversion</a>（MK_RSIReversion、7703002）</strong>：RSIは期間14で、30・70の水準から戻ったら建て、50か損切りで決済します。既定の損切りはATR×2.5です。</li>
+          </ul>
+
+          <h3>暦・時間帯系</h3>
+          <ul>
+            <li><strong><a href="https://www.mql5.com/ja/market/product/212092" target="_blank" rel="noopener">MethodKit Gotobi Fix</a>（MK_GotobiFix、7704001）</strong>：五十日（5・10・15・20・25・30日と月末）に動きます。週末や、日本の祝日モデル（既定オン）にあたる日は直前の東京営業日へ移します。祝日は暦のモデルで、告示と違う年があり得ます。既定では8:00（日本時間）からの短い窓で建て、EAの既定時刻9:55（日本時間）に決済します。この9:55はEAの既定の決済時刻であり、銀行が対顧客仲値を出す公式の時刻として確認できたものではありません。方向は入力で固定します（既定は買い）。損切りはATR(H1,14)×1.5です。五十日だから値動きが決まる、という前提のツールではありません。</li>
+          </ul>
+          <p>チャートの基本は「<a href="../../articles/technical-bunseki-hon/">チャートとテクニカル分析を学ぶ本の選び方</a>」も参考にしてください。手法を「必勝法」として扱う話の見分け方は、「<a href="../../articles/hisshoho-giten/">SNSや情報商材の「必勝法」を疑うときに見るチェックリスト</a>」で整理しています。</p>
+
+          <h2>リスク管理のための共通の仕組み</h2>
+          <p>どのEAにも次の仕組みがあります。ただし、損失が一定の範囲に収まるわけではありません。</p>
+
+          <h3>ロットの決め方と上限</h3>
+          <ul>
+            <li>固定ロット（既定 <code>InpFixedLot=0.01</code>）か、有効証拠金に対する%リスク（<code>InpRiskPercent</code> 既定1.0）を選べます。</li>
+            <li>%リスクは、プログラム上5%を超えないようにしています。</li>
+            <li>さらに最大ロット <code>InpMaxLot</code>（既定1.00）で上限をかけます。</li>
+          </ul>
+
+          <h3>損切りは必須</h3>
+          <p>損切りなしのモードはなく、計算できないときは発注しません。方式はATR×倍率、固定ポイント、手法の水準（使えないときはATR）です。</p>
+
+          <h3>ポジション数と1日の損失停止</h3>
+          <ul>
+            <li>最大ポジション数 <code>InpMaxPositions</code> は既定で1です（このEA・この銘柄）。</li>
+            <li>1日の損失停止 <code>InpDailyLossPct</code> は既定3.0%です（0でオフ）。サーバー日の開始時の残高（BALANCE）に対し、その後の有効証拠金（EQUITY）が指定%以上減ると、そのサーバー日の新規を止めます。<code>InpDailyLossClose</code>（既定true）なら、このEAの建玉も決済します。損失の上限を保証するものではありません。</li>
+          </ul>
+
+          <h3>そのほかの設定</h3>
+          <ul>
+            <li>スプレッドフィルター（ポイント指定、または損切り幅に対する%。後者の既定は20%）</li>
+            <li>マジックナンバー</li>
+            <li>ブローカーのGMTオフセット（既定2）と夏時間ルール（既定は米国式）</li>
+          </ul>
+          <p>時間帯の考え方は「<a href="../../articles/fx-torihiki-jikan-natsujikan/">FXの取引時間と夏時間</a>」で説明しています。</p>
+
+          <h3>ナンピン・グリッド・マーチンゲールはなし</h3>
+          <p>ソース上、ポジションを足す機能はありません。これはリスクがないという意味ではありません。</p>
+
+          <h2>MQL5マーケットでの一般的な購入・導入の流れ</h2>
+          <p>以下はMetaTrader公式ヘルプに沿った一般的な流れです。本記事で扱う11本の商品ページと、<a href="https://www.mql5.com/ja/users/atsushi999/seller" target="_blank" rel="noopener">MQL5の販売者ページ（Atsushi Oda / atsushi999）</a>は、2026年11月29日に公開中であることを確認しています。</p>
+          <p>同じ日に各商品ページを確認した時点では、本記事で扱う11本はいずれも200 USDの売り切り（購入ボタンは「購入する: 200 USD」、レンタルの案内なし）、アクティベーションは5回、バージョンは1.0と表示されていました。価格や表示は変わることがあるため、購入前に各商品ページで確認してください。</p>
+          <ol>
+            <li><strong>MQL5.communityのアカウントを用意する</strong>：マーケットの利用には有効なアカウントが必要です。持っていない場合は登録します。</li>
+            <li><strong>ターミナルに設定する</strong>：ターミナルの設定の「コミュニティ」タブで、アカウントを指定します。</li>
+            <li><strong>製品を探す</strong>：ナビゲータの「マーケット」から製品を探し、製品ページを開きます。</li>
+            <li><strong>支払う</strong>：コミュニティの残高か、対応する支払いシステムを使います。</li>
+          </ol>
+
+          <h3>デモ版について</h3>
+          <p>購入前にデモ版を無料でダウンロードできます。公式ヘルプによれば、エキスパートアドバイザーのデモ版はオンラインのチャートでは起動できず、取引の確認はストラテジーテスターで行う、などの制限があります。</p>
+
+          <h3>アクティベーションの一般ルール</h3>
+          <p>購入したアプリはコンピュータ（ハードウェアとOS）に紐づき、取引口座には紐づきません。ヘルプでは、製品には少なくとも5回のアクティベーションがあり、販売者が増やせるとされています。各商品で利用できる回数は、商品ページの表示（2026年11月29日時点では本記事の11本が5回）を確認してください。</p>
+
+          <h2>リスクとよくある質問</h2>
+          <p>店頭FXの損失リスクの詳細は、金融庁「<a href="https://www.fsa.go.jp/ordinary/iwagai/" target="_blank" rel="noopener">外国為替証拠金取引について</a>」を確認してください。仕組みの基本は「<a href="../../articles/fx-margin-leverage/">証拠金とレバレッジ</a>」「<a href="../../articles/fx-losscut-ijiritsu/">ロスカットと証拠金維持率</a>」で解説しています。</p>
+          <p><strong>損切りの価格で必ず決済されますか。</strong> いいえ。急変や窓開けのときは、指定どおりに決まらないことがあります。</p>
+          <p><strong>テスターとライブ口座は同じですか。</strong> 同じとは限りません。スプレッドの考え方は「<a href="../../articles/fx-spread-swap/">スプレッドとスワップ</a>」もご覧ください。</p>
+          <p><strong>特定の通貨ペアや設定はありますか。</strong> ありません。特定の通貨ペアや設定、売買のタイミングはすすめていません。</p>
+          <p><strong>時間帯を使うEAで、最初に確認することは。</strong> ブローカーのサーバー時刻（GMTオフセット）と夏時間ルールです。ずれていると、レンジや決済の時刻もずれます。</p>
+
+          <h2>まとめ</h2>
+          <ul>
+            <li>EAはルールで発注や決済を自動化するプログラムで、相場を判断するものではありません。</li>
+            <li>テスターの結果はライブと違うことがあります。過去の結果は将来の結果を保証するものではありません。</li>
+            <li>MethodKitは、よく知られた手法の考え方をルールにした参考用のツールです。損切り必須などの仕組みは、損失を限定するものではありません。</li>
+            <li>使うかどうかは読者ご自身の判断で、損失も読者ご自身の負担です。本記事は一般的な情報提供であり、個別の投資判断を助言するものではありません。</li>
+          </ul>
+
+          <h2>出典（2026年11月29日確認）</h2>
+          <ul>
+            <li><a href="https://www.metatrader5.com/ja/terminal/help/algotrading/trade_robots_indicators" target="_blank" rel="noopener">MetaTrader 5ヘルプ：エキスパートアドバイザーとカスタム指標</a></li>
+            <li><a href="https://www.metatrader5.com/ja/terminal/help/algotrading/autotrading" target="_blank" rel="noopener">MetaTrader 5ヘルプ：自動売買</a></li>
+            <li><a href="https://www.metatrader4.com/ja/trading-platform/help/autotrading/experts" target="_blank" rel="noopener">MetaTrader 4ヘルプ：エキスパートアドバイザー</a></li>
+            <li><a href="https://www.metatrader5.com/ja/terminal/help/algotrading/testing" target="_blank" rel="noopener">MetaTrader 5ヘルプ：テスト</a></li>
+            <li><a href="https://www.metatrader5.com/ja/terminal/help/algotrading/testing_features" target="_blank" rel="noopener">MetaTrader 5ヘルプ：テストの特徴</a></li>
+            <li><a href="https://www.metatrader5.com/ja/terminal/help/algotrading/tick_generation" target="_blank" rel="noopener">MetaTrader 5ヘルプ：ティック生成</a></li>
+            <li><a href="https://www.metatrader5.com/ja/terminal/help/market" target="_blank" rel="noopener">MetaTrader 5ヘルプ：マーケット</a></li>
+            <li><a href="https://www.metatrader5.com/ja/terminal/help/market/market_buy" target="_blank" rel="noopener">MetaTrader 5ヘルプ：アプリケーション購入の方法</a>（デモ版の制限、アクティベーションの一般ルール）</li>
+            <li><a href="https://www.fsa.go.jp/ordinary/iwagai/" target="_blank" rel="noopener">金融庁：いわゆる外国為替証拠金取引について</a></li>
+            <li><a href="https://lfb.mof.go.jp/kantou/kinyuu/toushijogen/annai.htm" target="_blank" rel="noopener">関東財務局：投資助言・代理業関係（登録等）</a></li>
+            <li><a href="https://www.metatrader5.com/ja/terminal/help/indicators/trend_indicators/ma" target="_blank" rel="noopener">MetaTrader 5ヘルプ：移動平均</a></li>
+            <li><a href="https://www.metatrader5.com/ja/terminal/help/indicators/trend_indicators/bb" target="_blank" rel="noopener">MetaTrader 5ヘルプ：ボリンジャーバンド</a></li>
+            <li><a href="https://www.metatrader5.com/ja/terminal/help/indicators/trend_indicators/psar" target="_blank" rel="noopener">MetaTrader 5ヘルプ：パラボリックSAR</a></li>
+            <li><a href="https://www.metatrader5.com/ja/terminal/help/indicators/trend_indicators/ikh" target="_blank" rel="noopener">MetaTrader 5ヘルプ：一目均衡表</a></li>
+            <li><a href="https://www.metatrader5.com/ja/terminal/help/indicators/oscillators/rsi" target="_blank" rel="noopener">MetaTrader 5ヘルプ：RSI</a></li>
+            <li><a href="https://www.metatrader5.com/ja/terminal/help/indicators/oscillators/atr" target="_blank" rel="noopener">MetaTrader 5ヘルプ：ATR</a></li>
+            <li><a href="https://www.tradingview.com/support/solutions/43000502253-donchian-channels-dc/" target="_blank" rel="noopener">TradingViewヘルプ：Donchian Channels</a>（一定期間の高値・安値でチャネルを描く、一般的な形の説明。公式の手法解説ではありません）</li>
+            <li>Richard D. Donchian, “Commodities: High Finance in Copper,” <em>Financial Analysts Journal</em>, Vol. 16, No. 6 (1960). doi:<a href="https://doi.org/10.2469/faj.v16.n6.133" target="_blank" rel="noopener">10.2469/faj.v16.n6.133</a>（週次の高値・安値抜けに関する公表例の書誌。本文は今回ボット制限のため未取得）</li>
+            <li><a href="https://www.tradingview.com/support/solutions/43000634738-supertrend/" target="_blank" rel="noopener">TradingViewヘルプ：Supertrend</a>（中央値にATR×倍率を足し引きする一般的な計算の参考。公式の実装ではありません）</li>
+          </ul>
+        </div>
+        <p class="article-endnote">本記事は一般的な情報提供です。税務助言、投資助言、特定の商品・業者・求人の推奨ではありません。制度やサービス内容は変わることがあります。最新の公式情報を確認してください。確認できていない事項は「未確認」と表示しています。就職、収入、税負担の軽減、投資の利益、最安値などは保証できません。</p>
+        <section class="related"><h2>関連する記事</h2><ul><li><a href="../../articles/technical-bunseki-hon/">チャートとテクニカル分析を学ぶ本の選び方。移動平均やローソク足の入門書を、使う前に確かめる見方</a></li><li><a href="../../articles/fx-torihiki-jikan-natsujikan/">FXの取引時間と米国の夏時間（サマータイム）。冬時間に切り替わると、何がずれるか</a></li><li><a href="../../articles/hisshoho-giten/">SNSや情報商材の「必勝法」を疑うときに見るチェックリスト</a></li><li><a href="../../articles/fx-slippage-yakujo/">FXのスリッページとは。成行・逆指値の注文で、約定価格が見ていた価格とずれる理由と、注文の前に確認すること</a></li></ul></section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul class="footer-nav">
+        <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/nisa/">新NISAの基礎</a></li>
+          <li><a href="../../categories/stock/">株と口座</a></li>
+          <li><a href="../../categories/fx/">FX</a></li>
+          <li><a href="../../categories/risk-tax/">リスクと税金</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+      </ul>
+      <nav class="sister-sites" aria-label="姉妹サイト">
+        <h2>姉妹サイト</h2>
+        <ul>
+        <li><a href="https://ats-business-hub.github.io/jitsumu-guide/">BON ZAM SHIBA｜働く人の実務ガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/travel-yoyaku-guide/">旅の予約ノート</a></li>
+        <li><a href="https://jobs.agtwn.com/">IT転職・社内SEガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/hikari-kaisen-guide/">光回線の申し込み前ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/hoken-sodan-guide/">保険相談の確認ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/online-school-guide/">オンラインスクールの申し込み前ノート</a></li>
+        </ul>
+      </nav>
+      <p>運営：BON ZAM SHIBA　｜　仕組みとリスクを先に整理する</p>
+      <p>記事内のリンクの一部には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）が含まれます。詳細は「プライバシー・広告」をご覧ください。</p>
+      <p>就職、転職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。制度や各サービスの条件は公式情報で確認してください。確認できていない事項は「未確認」と表示します。</p>
+      <p class="small">© 2026 BON ZAM SHIBA</p>
+    </div>
+  </footer>
+</body>
+</html>

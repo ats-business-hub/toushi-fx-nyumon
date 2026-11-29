@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ats-business-hub.github.io/toushi-fx-nyumon/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://ats-business-hub.github.io/toushi-fx-nyumon/about/</loc>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://ats-business-hub.github.io/toushi-fx-nyumon/categories/fx/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://ats-business-hub.github.io/toushi-fx-nyumon/categories/risk-tax/</loc>
@@ -78,7 +78,7 @@
   </url>
   <url>
     <loc>https://ats-business-hub.github.io/toushi-fx-nyumon/articles/hisshoho-giten/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://ats-business-hub.github.io/toushi-fx-nyumon/articles/toushi-hajimete-hon/</loc>
@@ -207,7 +207,7 @@
   </url>
   <url>
     <loc>https://ats-business-hub.github.io/toushi-fx-nyumon/articles/technical-bunseki-hon/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://ats-business-hub.github.io/toushi-fx-nyumon/articles/fx-slippage-yakujo/</loc>
@@ -231,6 +231,10 @@
   </url>
   <url>
     <loc>https://ats-business-hub.github.io/toushi-fx-nyumon/articles/fx-torihiki-jikan-natsujikan/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ats-business-hub.github.io/toushi-fx-nyumon/articles/fx-ea-methodkit/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
 </urlset>
