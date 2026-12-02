@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FXの取引数量（ロット）の決め方。1回の取引で許容する損失額から逆算し、必要証拠金と証拠金維持率を注文の前に確認する｜はじめての投資・FX入門</title>
+  <meta name="description" content="FXの注文画面で「何通貨（何ロット）で注文するか」を、口座の残高の大きさだけで決めると、想定より大きな損失になりやすくなります。1回の取引で許容する損失額と、決済の逆指値までの値幅から数量を逆算する考え方、1ロットの通貨数が会社で違う点、必要証拠金と証拠金維持率の確かめ方を整理します。利益や損失の限定は保証しません。">
+  <meta name="robots" content="index,follow">
+  <meta property="og:title" content="FXの取引数量（ロット）の決め方。1回の取引で許容する損失額から逆算し、必要証拠金と証拠金維持率を注文の前に確認する｜はじめての投資・FX入門">
+  <meta property="og:description" content="FXの注文画面で「何通貨（何ロット）で注文するか」を、口座の残高の大きさだけで決めると、想定より大きな損失になりやすくなります。1回の取引で許容する損失額と、決済の逆指値までの値幅から数量を逆算する考え方、1ロットの通貨数が会社で違う点、必要証拠金と証拠金維持率の確かめ方を整理します。利益や損失の限定は保証しません。">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://ats-business-hub.github.io/toushi-fx-nyumon/articles/fx-torihiki-suryo/">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-desktop">
+      <div class="header-inner">
+        <a class="brand" href="../../">
+          <span class="mark">投</span>
+          <span class="brand-text">
+            <span class="brand-name">はじめての投資・FX入門</span>
+            <span class="brand-tag">仕組みとリスクを先に整理する</span>
+          </span>
+        </a>
+        <label class="nav-toggle" for="nav-check" aria-label="メニューを開く"><span></span></label>
+      </div>
+      <input type="checkbox" id="nav-check">
+      <nav class="site-nav" aria-label="主要">
+        <ul>
+          <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/nisa/">新NISAの基礎</a></li>
+          <li><a href="../../categories/stock/">株と口座</a></li>
+          <li><a href="../../categories/fx/">FX</a></li>
+          <li><a href="../../categories/risk-tax/">リスクと税金</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  
+  <main>
+    <article class="wrap">
+      <header class="article-header measure">
+        <nav class="crumbs" aria-label="パンくず"><a href="../../">トップ</a> ／ <a href="../../categories/fx/">FX</a> ／ FXの取引数量（ロット）の決め方。1回の取引で許容する損失額から逆算し、必要証拠金と証拠金維持率を注文の前に確認する</nav>
+        <p class="kicker">FX</p>
+        <h1>FXの取引数量（ロット）の決め方。1回の取引で許容する損失額から逆算し、必要証拠金と証拠金維持率を注文の前に確認する</h1>
+        <p class="meta">公開日（サイト原稿）：2026-12-02　記述の基準日：2026-12-02</p>
+      </header>
+      <div class="measure">
+        <p class="pr-notice"><strong>広告（PR）について。</strong>本記事には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）リンクが含まれます。リンク経由で申し込みや利用があった場合、運営者が紹介料を受け取ることがあります。リンクはテキストのみです。就職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。各サービスの対象条件・成果地点・料金は、申し込み前に公式ページで確認してください。</p>
+        <div class="article-body">
+<p class="next-step-jump"><a href="#next-step">▶ 比べる点と窓口の例は「次のステップ」へ（広告を含みます）</a></p>
+          <p>FXの注文画面には、通貨ペアと売買の向きのほかに「数量」を入れる欄があります。ここを「口座にお金があるから」「前回と同じだから」で決めていると、相場が逆に動いたときの損失が、自分の想定を大きく超えることがあります。</p>
+<p>この記事は、FXの取引数量を決めるときに、注文の前に確かめたい考え方と順番を整理したものです。特定の数量や手法を勧めるものではありません。FXは元本を超える損失が出ることがあり、利益や損失の限定は保証できません。取引の単位や証拠金の計算方法は、FX会社と口座のルールで確認してください。</p>
+<h2>「1ロット」の通貨数は、会社によって違う</h2>
+<p>注文画面の数量は、「通貨」で入れる会社と、「ロット（Lot）」で入れる会社があります。1ロットが何通貨かは、FX会社やコースによって違います。</p>
+<table>
+<thead>
+<tr>
+<th>確認する項目</th>
+<th>見るところ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1ロットは何通貨か</td>
+<td>取引ルール、注文画面の表示</td>
+</tr>
+<tr>
+<td>最小の取引単位</td>
+<td>公式サイトの取引条件</td>
+</tr>
+<tr>
+<td>1回に注文できる上限</td>
+<td>取引ルール</td>
+</tr>
+</tbody>
+</table>
+<p>同じ「1」と入れても、会社によって1,000通貨のこともあれば、10,000通貨のこともあります。少額から始める場合の取引単位は、<a href="../../articles/fx-1000tsuka-hajime/">【2026年11月版】FXを少額（1,000通貨）から始める方法と口座選びの注意点</a>も見てください。</p>
+<h2>損失の許容額から、数量を逆算する</h2>
+<p>数量は、「1回の取引で、いくらまでの損失なら受け入れるか」から逆算する考え方があります。</p>
+<ol>
+<li><strong>許容する損失額を決める。</strong> 口座の資金のうち、1回の取引で失ってもよい額を先に決める</li>
+<li><strong>決済の逆指値までの値幅を決める。</strong> どこまで逆に動いたら損失を確定させるかを、注文の前に決める</li>
+<li><strong>1pipsあたりの損益を出す。</strong> 数量によって、1pips動いたときの損益が変わる</li>
+<li><strong>数量を計算する。</strong> 許容する損失額 ÷（逆指値までのpips × 1通貨あたり1pipsの損益）</li>
+</ol>
+<p>たとえば、米ドル/円で1pipsを0.01円とすると、1万通貨なら1pipsで100円動きます。許容する損失を5,000円、逆指値までの値幅を50pipsとすると、50pips × 100円 ＝ 5,000円なので、1万通貨が目安の上限になります。これは計算の例で、実際の損失は、スリッページや窓開けで逆指値より大きくなることがあります。pipsの計算は<a href="../../articles/fx-pips-soneki/">FXのpipsと損益の計算。注文の前に、1pips動いたらいくら増減するかを確かめる</a>で整理しています。</p>
+<h2>必要証拠金と、証拠金維持率も確かめる</h2>
+<p>数量を決めたら、その数量で注文するのに必要な証拠金と、注文後の証拠金維持率を確認します。</p>
+<ul>
+<li><strong>必要証拠金。</strong> 個人のFXでは、レバレッジの上限が25倍とされており、必要証拠金はおおむね「取引金額 ÷ 25」が目安になる。たとえば仮に1ドル＝150円なら、1万通貨の取引金額は150万円で、必要証拠金の目安は6万円になる</li>
+<li><strong>証拠金維持率。</strong> 口座の有効証拠金を、必要証拠金で割った割合。これが会社の定める水準を下回ると、ロスカットになる</li>
+</ul>
+<p>数量を増やすほど、少しの値動きで証拠金維持率が下がりやすくなります。ロスカットの仕組みは<a href="../../articles/fx-losscut-ijiritsu/">FXの証拠金維持率とロスカットは、何を止めて、何を止められないか</a>、証拠金とレバレッジの関係は<a href="../../articles/fx-margin-leverage/">【2026年11月版】FXの証拠金とレバレッジの仕組み</a>を見てください。</p>
+<h2>注文の前に確認する順番</h2>
+<ol>
+<li>1ロットが何通貨かと、最小の取引単位</li>
+<li>1回の取引で許容する損失額と、決済の逆指値の位置</li>
+<li>計算した数量で、1pipsあたりの損益がいくらになるか</li>
+<li>その数量での必要証拠金と、注文後の証拠金維持率</li>
+<li>同時に持つほかのポジションを含めた、口座全体の維持率</li>
+</ol>
+<h2>取引単位と証拠金のルールを確認できる窓口の例</h2>
+<p>1ロットの通貨数や最小の取引単位、必要証拠金の計算方法を、公式の取引ルールで確認する一例として、<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCH+GDF8R6+1WP2+69WPU" target="_blank" rel="sponsored nofollow noopener noreferrer">DMM FX</a>、<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCL+12PA6Q+48D0+68EPE" target="_blank" rel="sponsored nofollow noopener noreferrer">FXTF</a>があります。取引単位、必要証拠金の計算、ロスカットの水準は、会社とコース、時期によって違います（最新の内容は<span class="unverified">未確認</span>）。特定のFX会社を勧めるものではなく、利益や損失の限定は保証できません。FXは元本を超える損失が出ることがあります。最新の手数料・条件は公式サイトでご確認ください。</p>
+<h2>よくある質問</h2>
+<p><strong>口座の資金が多ければ、数量を増やしても安全ですか。</strong> 資金が多くても、数量を増やせば1pipsあたりの損益が大きくなります。安全かどうかは、許容する損失額と逆指値の位置から考えてください。</p>
+<p><strong>逆指値を入れておけば、損失は計算どおりに収まりますか。</strong> 相場が急に動いたときや、週明けの窓開けでは、逆指値より不利な価格で約定することがあります。計算した額より損失が大きくなることがあります。</p>
+<p><strong>複数の通貨ペアを同時に持つときは、どう考えますか。</strong> それぞれの許容損失額を足した合計が、口座全体で受け入れられる額かを確認してください。証拠金維持率は口座全体で計算されることが一般的です。</p>
+<p><strong>数量を途中で減らせますか。</strong> 多くの会社で、ポジションの一部だけを決済できます。一部決済の方法と最小単位は、取引ルールで確認してください。</p>
+<h2>まとめ</h2>
+<ul>
+<li>1ロットの通貨数は会社によって違うので、注文画面の単位を先に確認する</li>
+<li>数量は、許容する損失額と逆指値までの値幅から逆算する考え方がある</li>
+<li>必要証拠金と、注文後の証拠金維持率も合わせて確かめる</li>
+<li>逆指値があっても、相場の急変で損失が計算より大きくなることがある</li>
+<li>最新の取引ルールは、FX会社の公式サイトでご確認ください</li>
+</ul>
+<section class="next-step" id="next-step">
+<h2>次のステップ：公式ページで確認する</h2>
+<p><strong>広告（PR）。</strong>公式案内や関連する本を確認する窓口の一例として、<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCH+GDF8R6+1WP2+69WPU" target="_blank" rel="sponsored nofollow noopener noreferrer">DMM FX</a>、<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCL+12PA6Q+48D0+68EPE" target="_blank" rel="sponsored nofollow noopener noreferrer">FXTF</a>があります。推奨ではありません。投資の利益、元本の保全、税負担の軽減は保証しません。最新情報は公式サイトでご確認ください。</p>
+<p>関連する確認は、<a href="../../articles/fx-pips-soneki/">FXのpipsと損益の計算。注文の前に、1pips動いたらいくら増減するかを確かめる</a>、<a href="../../articles/fx-losscut-ijiritsu/">FXの証拠金維持率とロスカットは、何を止めて、何を止められないか</a>、<a href="../../articles/fx-margin-leverage/">【2026年11月版】FXの証拠金とレバレッジの仕組み</a>も見てください。</p>
+</section>
+
+        </div>
+        <p class="article-endnote">本記事は一般的な情報提供です。税務助言、投資助言、特定の商品・業者・求人の推奨ではありません。制度やサービス内容は変わることがあります。最新の公式情報を確認してください。確認できていない事項は「未確認」と表示しています。就職、収入、税負担の軽減、投資の利益、最安値などは保証できません。</p>
+        <section class="related"><h2>関連する記事</h2><ul><li><a href="../../articles/fx-spread-swap/">FXのスプレッドとスワップは、どこを公式で確認するか</a></li><li><a href="../../articles/fx-losscut-ijiritsu/">FXの証拠金維持率とロスカットは、何を止めて、何を止められないか</a></li><li><a href="../../articles/fx-benkyo-hon/">FXの勉強に役立つ本の選び方</a></li><li><a href="../../articles/fx-koza-kakunin/">FX口座を開く前に、取引単位・取引時間・登録情報を確認する</a></li></ul></section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul class="footer-nav">
+        <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/nisa/">新NISAの基礎</a></li>
+          <li><a href="../../categories/stock/">株と口座</a></li>
+          <li><a href="../../categories/fx/">FX</a></li>
+          <li><a href="../../categories/risk-tax/">リスクと税金</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+      </ul>
+      <nav class="sister-sites" aria-label="姉妹サイト">
+        <h2>姉妹サイト</h2>
+        <ul>
+        <li><a href="https://ats-business-hub.github.io/jitsumu-guide/">BON ZAM SHIBA｜働く人の実務ガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/travel-yoyaku-guide/">旅の予約ノート</a></li>
+        <li><a href="https://jobs.agtwn.com/">IT転職・社内SEガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/hikari-kaisen-guide/">光回線の申し込み前ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/hoken-sodan-guide/">保険相談の確認ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/online-school-guide/">オンラインスクールの申し込み前ノート</a></li>
+        </ul>
+      </nav>
+      <p>運営：BON ZAM SHIBA　｜　仕組みとリスクを先に整理する</p>
+      <p>記事内のリンクの一部には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）が含まれます。詳細は「プライバシー・広告」をご覧ください。</p>
+      <p>就職、転職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。制度や各サービスの条件は公式情報で確認してください。確認できていない事項は「未確認」と表示します。</p>
+      <p class="small">© 2026 BON ZAM SHIBA</p>
+    </div>
+  </footer>
+</body>
+</html>
