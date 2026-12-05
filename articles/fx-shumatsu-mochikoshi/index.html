@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FXでポジションを週末に持ち越す前に。月曜朝の「窓開け」、逆指値が想定と違う価格で約定すること、ロスカットと不足金を確認する｜はじめての投資・FX入門</title>
+  <meta name="description" content="FXの取引は、土日など市場が閉まっている間はできないのが基本です。金曜日の終値と月曜日の始値が大きく離れる「窓開け」が起きると、決済の逆指値やロスカットが想定と違う価格で約定し、証拠金を超える損失が出ることもあります。週末に持ち越す前に確かめること、スワップポイントの付き方、持ち越さない選択肢を整理します。利益や損失の限定は保証しません。">
+  <meta name="robots" content="index,follow">
+  <meta property="og:title" content="FXでポジションを週末に持ち越す前に。月曜朝の「窓開け」、逆指値が想定と違う価格で約定すること、ロスカットと不足金を確認する｜はじめての投資・FX入門">
+  <meta property="og:description" content="FXの取引は、土日など市場が閉まっている間はできないのが基本です。金曜日の終値と月曜日の始値が大きく離れる「窓開け」が起きると、決済の逆指値やロスカットが想定と違う価格で約定し、証拠金を超える損失が出ることもあります。週末に持ち越す前に確かめること、スワップポイントの付き方、持ち越さない選択肢を整理します。利益や損失の限定は保証しません。">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://ats-business-hub.github.io/toushi-fx-nyumon/articles/fx-shumatsu-mochikoshi/">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-desktop">
+      <div class="header-inner">
+        <a class="brand" href="../../">
+          <span class="mark">投</span>
+          <span class="brand-text">
+            <span class="brand-name">はじめての投資・FX入門</span>
+            <span class="brand-tag">仕組みとリスクを先に整理する</span>
+          </span>
+        </a>
+        <label class="nav-toggle" for="nav-check" aria-label="メニューを開く"><span></span></label>
+      </div>
+      <input type="checkbox" id="nav-check">
+      <nav class="site-nav" aria-label="主要">
+        <ul>
+          <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/nisa/">新NISAの基礎</a></li>
+          <li><a href="../../categories/stock/">株と口座</a></li>
+          <li><a href="../../categories/fx/">FX</a></li>
+          <li><a href="../../categories/risk-tax/">リスクと税金</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  
+  <main>
+    <article class="wrap">
+      <header class="article-header measure">
+        <nav class="crumbs" aria-label="パンくず"><a href="../../">トップ</a> ／ <a href="../../categories/fx/">FX</a> ／ FXでポジションを週末に持ち越す前に。月曜朝の「窓開け」、逆指値が想定と違う価格で約定すること、ロスカットと不足金を確認する</nav>
+        <p class="kicker">FX</p>
+        <h1>FXでポジションを週末に持ち越す前に。月曜朝の「窓開け」、逆指値が想定と違う価格で約定すること、ロスカットと不足金を確認する</h1>
+        <p class="meta">公開日（サイト原稿）：2026-12-05　記述の基準日：2026-12-05　更新日：2026-12-05</p>
+      </header>
+      <div class="measure">
+        <p class="pr-notice"><strong>広告（PR）について。</strong>本記事には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）リンクが含まれます。リンク経由で申し込みや利用があった場合、運営者が紹介料を受け取ることがあります。リンクはテキストのみです。就職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。各サービスの対象条件・成果地点・料金は、申し込み前に公式ページで確認してください。</p>
+        <div class="article-body">
+<p class="next-step-jump"><a href="#next-step">▶ 比べる点と窓口の例は「次のステップ」へ（広告を含みます）</a></p>
+          <p>FXは平日ほぼ24時間取引できますが、土日など市場が閉まっている間は、基本的に取引ができません。その間に大きなニュースがあると、月曜日の朝、相場が金曜日の終値から離れた価格で始まることがあります。これを「窓開け（ギャップ）」と呼びます。</p>
+<p>この記事は、ポジションを週末に持ち越す前に確かめることを整理したものです。特定の会社や取引方法の推奨ではありません。取引時間やロスカットの仕組みは会社によって違うので、各社の公式の取引ルールで確認してください。利益や損失の限定は保証できません。</p>
+<h2>窓開けとは</h2>
+<p>金曜日の取引が終わってから月曜日の取引が始まるまでの間に、相場に影響するできごと（選挙、要人の発言、災害、地政学的なニュースなど）があると、月曜日の最初の価格が金曜日の終値から大きく離れることがあります。チャート上で、ローソク足の間にすき間（窓）があくように見えるのが名前の由来です。</p>
+<p>窓開けの幅や頻度は、あらかじめ分かりません。何も起きずに持ち越せる週も多い一方で、まれに大きな窓が開くことがあります。</p>
+<h2>逆指値とロスカットは、窓の分だけ不利な価格になることがある</h2>
+<table>
+<thead>
+<tr>
+<th>注文・仕組み</th>
+<th>窓開けのときに起こりうること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>決済の逆指値（損切り）</td>
+<td>指定した価格を飛び越えて始まると、始値付近など、指定より不利な価格で約定することがある</td>
+</tr>
+<tr>
+<td>決済の指値（利益確定）</td>
+<td>有利な方向に窓が開いた場合の約定価格は、会社のルールで確かめる</td>
+</tr>
+<tr>
+<td>ロスカット</td>
+<td>証拠金維持率が基準を下回った時点の価格ではなく、それより不利な価格で執行されることがある</td>
+</tr>
+</tbody>
+</table>
+<p>約定の価格がずれる仕組みは<a href="../../articles/fx-slippage-yakujo/">FXのスリッページとは。成行・逆指値の注文で、約定価格が見ていた価格とずれる理由と、注文の前に確認すること</a>、ロスカットの仕組みは<a href="../../articles/fx-losscut-ijiritsu/">FXの証拠金維持率とロスカットは、何を止めて、何を止められないか</a>で整理しています。</p>
+<h2>証拠金を超える損失（不足金）</h2>
+<p>窓が大きく開き、ロスカットが不利な価格で執行されると、損失が口座の証拠金を上回ることがあります。その場合、足りない分（不足金）を入金する必要があるとされています。「ロスカットがあるから損失は証拠金の範囲で済む」とは限りません。</p>
+<h2>週末に持ち越す前に確かめること</h2>
+<ol>
+<li>金曜日の取引終了時刻と、月曜日の取引開始時刻（米国の夏時間・冬時間で変わる。<a href="../../articles/fx-torihiki-jikan-natsujikan/">FXの取引時間と米国の夏時間（サマータイム）。冬時間に切り替わると、何がずれるか</a>）</li>
+<li>証拠金維持率に余裕があるか（窓が開いても、すぐにロスカットにならないか）</li>
+<li>取引数量が、口座の大きさに対して大きすぎないか</li>
+<li>週末に予定されている選挙や会合など、大きなイベントがないか</li>
+<li>決済の逆指値が、窓開けのときにどう約定するか（会社の説明）</li>
+</ol>
+<h2>スワップポイントの付き方</h2>
+<p>土日の分のスワップポイントは、週の特定の曜日にまとめて付与される会社が多いとされています。何曜日に何日分が付くかは会社によって違い、祝日や年末年始でも変わります。スワップが支払いになる向きのポジションでは、まとめて差し引かれることになります。スワップの基本は、各社の公式の説明で確かめてください。年末年始の休場の注意は<a href="../../articles/fx-nenmatsu-kyujo/">年末年始のFXは、休場と流動性の低下を、公式案内で先に確認する</a>を見てください。</p>
+<h2>持ち越さないという選択肢</h2>
+<ul>
+<li>金曜日のうちに決済して、週末は持ち越さない</li>
+<li>持ち越す場合は数量を減らし、証拠金維持率に余裕を持たせる</li>
+<li>大きなイベントの前の週末は、新しいポジションを持たない</li>
+</ul>
+<p>どれが合うかは、取引の目的と、許容できる損失の大きさで変わります。</p>
+<h2>取引時間とロスカットのルールを確認できる窓口の例</h2>
+<p><strong>広告（PR）。</strong>週明けの取引開始時刻や、ロスカット・逆指値の約定のルール、スワップポイントの付与日を、公式の取引ルールで確認する一例として、<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCH+GDF8R6+1WP2+69WPU" target="_blank" rel="sponsored nofollow noopener noreferrer">DMM FX</a>、<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCL+12PA6Q+48D0+68EPE" target="_blank" rel="sponsored nofollow noopener noreferrer">FXTF</a>があります。取引時間、ロスカットの基準、スワップの付与日は会社によって違います（最新の内容は<span class="unverified">未確認</span>）。特定の会社を勧めるものではなく、利益や損失の限定は保証できません。FXは元本を超える損失が出る場合がある取引です。最新の条件は公式サイトでご確認ください。</p>
+<h2>よくある質問</h2>
+<p><strong>週末の間に決済の注文を出せますか。</strong> 注文の受付はできても、約定は市場が開いてからになる会社があります。受付の可否と約定の扱いは、会社の説明で確かめてください。</p>
+<p><strong>窓は必ず埋まると聞きました。</strong> 「窓埋め」という言葉はありますが、窓が埋まるかどうか、いつ埋まるかは分かりません。それを前提にした取引はおすすめできません。</p>
+<p><strong>週末に持ち越すとスワップが多くもらえますか。</strong> 週末分がまとめて付くことはありますが、受け取りか支払いかは通貨ペアと売買の向きで変わります。窓開けの損失がスワップを上回ることもあります。</p>
+<p><strong>デモ口座で窓開けを確かめられますか。</strong> デモ口座でも週明けの値動きは見られますが、約定の条件が本番と同じとは限りません。</p>
+<h2>まとめ</h2>
+<ul>
+<li>週末は取引できず、月曜日の朝に窓が開くことがある</li>
+<li>窓開けのときは、逆指値やロスカットが想定より不利な価格で約定することがある</li>
+<li>損失が証拠金を超えると、不足金の入金が必要になる場合がある</li>
+<li>持ち越すなら、証拠金維持率と数量、週末のイベントを確かめる</li>
+<li>最新の取引ルールは、各社の公式サイトでご確認ください</li>
+</ul>
+<section class="next-step" id="next-step">
+<h2>次のステップ：公式ページで確認する</h2>
+<p><strong>広告（PR）。</strong>公式案内や関連する本を確認する窓口の一例として、<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCH+GDF8R6+1WP2+69WPU" target="_blank" rel="sponsored nofollow noopener noreferrer">DMM FX</a>、<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCL+12PA6Q+48D0+68EPE" target="_blank" rel="sponsored nofollow noopener noreferrer">FXTF</a>があります。推奨ではありません。投資の利益、元本の保全、税負担の軽減は保証しません。最新情報は公式サイトでご確認ください。</p>
+<p>関連する確認は、<a href="../../articles/fx-slippage-yakujo/">FXのスリッページとは。成行・逆指値の注文で、約定価格が見ていた価格とずれる理由と、注文の前に確認すること</a>、<a href="../../articles/fx-losscut-ijiritsu/">FXの証拠金維持率とロスカットは、何を止めて、何を止められないか</a>、<a href="../../articles/fx-torihiki-jikan-natsujikan/">FXの取引時間と米国の夏時間（サマータイム）。冬時間に切り替わると、何がずれるか</a>も見てください。</p>
+</section>
+
+        </div>
+        <p class="article-endnote">本記事は一般的な情報提供です。税務助言、投資助言、特定の商品・業者・求人の推奨ではありません。制度やサービス内容は変わることがあります。最新の公式情報を確認してください。確認できていない事項は「未確認」と表示しています。就職、収入、税負担の軽減、投資の利益、最安値などは保証できません。</p>
+        <section class="related"><h2>関連する記事</h2><ul><li><a href="../../articles/fx-spread-swap/">FXのスプレッドとスワップは、どこを公式で確認するか</a></li><li><a href="../../articles/fx-losscut-ijiritsu/">FXの証拠金維持率とロスカットは、何を止めて、何を止められないか</a></li><li><a href="../../articles/fx-benkyo-hon/">FXの勉強に役立つ本の選び方</a></li><li><a href="../../articles/fx-koza-kakunin/">FX口座を開く前に、取引単位・取引時間・登録情報を確認する</a></li></ul></section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul class="footer-nav">
+        <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/nisa/">新NISAの基礎</a></li>
+          <li><a href="../../categories/stock/">株と口座</a></li>
+          <li><a href="../../categories/fx/">FX</a></li>
+          <li><a href="../../categories/risk-tax/">リスクと税金</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+      </ul>
+      <nav class="sister-sites" aria-label="姉妹サイト">
+        <h2>姉妹サイト</h2>
+        <ul>
+        <li><a href="https://ats-business-hub.github.io/jitsumu-guide/">BON ZAM SHIBA｜働く人の実務ガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/travel-yoyaku-guide/">旅の予約ノート</a></li>
+        <li><a href="https://jobs.agtwn.com/">IT転職・社内SEガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/hikari-kaisen-guide/">光回線の申し込み前ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/hoken-sodan-guide/">保険相談の確認ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/online-school-guide/">オンラインスクールの申し込み前ノート</a></li>
+        </ul>
+      </nav>
+      <p>運営：BON ZAM SHIBA　｜　仕組みとリスクを先に整理する</p>
+      <p>記事内のリンクの一部には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）が含まれます。詳細は「プライバシー・広告」をご覧ください。</p>
+      <p>就職、転職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。制度や各サービスの条件は公式情報で確認してください。確認できていない事項は「未確認」と表示します。</p>
+      <p class="small">© 2026 BON ZAM SHIBA</p>
+    </div>
+  </footer>
+</body>
+</html>
