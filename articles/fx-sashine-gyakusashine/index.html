@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FXの指値注文と逆指値注文の違い。現在より「有利な価格」か「不利な価格」かで分かれる仕組み、買い・売りと新規・決済での使い方、逆指値が指定した価格より不利に約定することがある理由｜はじめての投資・FX入門</title>
+  <meta name="description" content="FXを始めたばかりの人が「FX 指値 逆指値 違い」「逆指値 損切り 約定」と調べたときに、FX会社と金融先物取引業協会の公式の説明（2026-12-16確認）をもとに整理します。指値注文は現時点よりも有利な価格を指定する注文で、逆指値注文は現時点よりも不利な価格を指定する注文であること、買いなら指値は現在より下、逆指値は現在より上の価格を指定すること、決済では利益確定に指値、損失を限定する損切りに逆指値を使うことが多いこと、相場が大きく変動したときや週明けに価格が飛ぶときは、逆指値が指定した価格より不利な価格で約定することがあること、注文の有効期限とあわせて確認することをまとめます。損失の限定や利益は保証しません。">
+  <meta name="robots" content="index,follow">
+  <meta property="og:title" content="FXの指値注文と逆指値注文の違い。現在より「有利な価格」か「不利な価格」かで分かれる仕組み、買い・売りと新規・決済での使い方、逆指値が指定した価格より不利に約定することがある理由｜はじめての投資・FX入門">
+  <meta property="og:description" content="FXを始めたばかりの人が「FX 指値 逆指値 違い」「逆指値 損切り 約定」と調べたときに、FX会社と金融先物取引業協会の公式の説明（2026-12-16確認）をもとに整理します。指値注文は現時点よりも有利な価格を指定する注文で、逆指値注文は現時点よりも不利な価格を指定する注文であること、買いなら指値は現在より下、逆指値は現在より上の価格を指定すること、決済では利益確定に指値、損失を限定する損切りに逆指値を使うことが多いこと、相場が大きく変動したときや週明けに価格が飛ぶときは、逆指値が指定した価格より不利な価格で約定することがあること、注文の有効期限とあわせて確認することをまとめます。損失の限定や利益は保証しません。">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://ats-business-hub.github.io/toushi-fx-nyumon/articles/fx-sashine-gyakusashine/">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-desktop">
+      <div class="header-inner">
+        <a class="brand" href="../../">
+          <span class="mark">投</span>
+          <span class="brand-text">
+            <span class="brand-name">はじめての投資・FX入門</span>
+            <span class="brand-tag">仕組みとリスクを先に整理する</span>
+          </span>
+        </a>
+        <label class="nav-toggle" for="nav-check" aria-label="メニューを開く"><span></span></label>
+      </div>
+      <input type="checkbox" id="nav-check">
+      <nav class="site-nav" aria-label="主要">
+        <ul>
+          <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/nisa/">新NISAの基礎</a></li>
+          <li><a href="../../categories/stock/">株と口座</a></li>
+          <li><a href="../../categories/fx/">FX</a></li>
+          <li><a href="../../categories/risk-tax/">リスクと税金</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  
+  <main>
+    <article class="wrap">
+      <header class="article-header measure">
+        <nav class="crumbs" aria-label="パンくず"><a href="../../">トップ</a> ／ <a href="../../categories/fx/">FX</a> ／ FXの指値注文と逆指値注文の違い。現在より「有利な価格」か「不利な価格」かで分かれる仕組み、買い・売りと新規・決済での使い方、逆指値が指定した価格より不利に約定することがある理由</nav>
+        <p class="kicker">FX</p>
+        <h1>FXの指値注文と逆指値注文の違い。現在より「有利な価格」か「不利な価格」かで分かれる仕組み、買い・売りと新規・決済での使い方、逆指値が指定した価格より不利に約定することがある理由</h1>
+        <p class="meta">公開日（サイト原稿）：2026-12-16　記述の基準日：2026-12-16</p>
+      </header>
+      <div class="measure">
+        <p class="pr-notice"><strong>広告（PR）について。</strong>本記事には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）リンクが含まれます。リンク経由で申し込みや利用があった場合、運営者が紹介料を受け取ることがあります。リンクはテキストのみです。就職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。各サービスの対象条件・成果地点・料金は、申し込み前に公式ページで確認してください。</p>
+        <div class="article-body">
+          <p>FXの注文画面には、「成行」「指値」「逆指値」といった選択肢が並びます。名前が似ている指値と逆指値は、<strong>現在の価格より有利な価格を指定するか、不利な価格を指定するか</strong>で分かれます。ここを取り違えると、思っていたのと反対の注文を出してしまうことがあります。</p>
+<p>この記事は、FX会社の注文方法の公式説明と、金融先物取引業協会のFXのリスクの解説（2026-12-16確認）をもとに、指値注文と逆指値注文の違いを整理したものです。注文の有効期限は<a href="../../articles/fx-chumon-yuko-kigen/">FXの注文の有効期限（当日限り・週末まで・無期限・日時指定）。出した注文がいつまで残り、いつ消えるかを確認する</a>、約定価格のずれ（スリッページ）は<a href="../../articles/fx-slippage-yakujo/">FXのスリッページとは。成行・逆指値の注文で、約定価格が見ていた価格とずれる理由と、注文の前に確認すること</a>で扱っています。注文の種類によって、損失を一定の範囲に抑えられることは保証できません。</p>
+<h2>指値注文と逆指値注文の違い</h2>
+<p>FX会社の説明では、次のように区別されています。</p>
+<table>
+<thead>
+<tr>
+<th>注文</th>
+<th>指定する価格</th>
+<th>使われる場面の例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>指値注文</td>
+<td>現時点よりも<strong>有利な</strong>価格</td>
+<td>今より安くなったら買いたい、高くなったら売りたいとき</td>
+</tr>
+<tr>
+<td>逆指値注文</td>
+<td>現時点よりも<strong>不利な</strong>価格</td>
+<td>相場の流れに乗りたいとき、損失を限定（損切り）したいとき</td>
+</tr>
+</tbody>
+</table>
+<p>「有利」「不利」は、買いと売りで向きが逆になります。</p>
+<ul>
+<li><strong>買い注文</strong>：安く買えれば有利なので、指値は現在より<strong>下</strong>、逆指値は現在より<strong>上</strong>の価格を指定する</li>
+<li><strong>売り注文</strong>：高く売れれば有利なので、指値は現在より<strong>上</strong>、逆指値は現在より<strong>下</strong>の価格を指定する</li>
+</ul>
+<p>たとえば、ある通貨ペアが1ドル＝150円のときに、「149円まで下がったら買う」は買いの指値注文、「151円まで上がったら買う」は買いの逆指値注文です。</p>
+<h2>新規の注文と決済の注文</h2>
+<p>指値も逆指値も、新しくポジションを持つ「新規」と、持っているポジションを閉じる「決済」の両方で使えます。</p>
+<h3>新規の注文</h3>
+<ul>
+<li>今より有利な価格で入りたいときは、指値注文</li>
+<li>一定の価格を抜けたら、その流れに乗って入りたいときは、逆指値注文</li>
+</ul>
+<h3>決済の注文</h3>
+<p>持っているポジションを決済するときは、次のように使い分けることが多いです。</p>
+<ul>
+<li><strong>利益確定</strong>：買いで持っているなら、買った価格より高い価格で売る。売りで決済するので、高い価格は有利な価格になり、<strong>指値注文</strong>になる</li>
+<li><strong>損切り</strong>：買いで持っているなら、買った価格より低い価格で売る。売りで決済するので、低い価格は不利な価格になり、<strong>逆指値注文</strong>になる</li>
+</ul>
+<p>売りで持っている場合は、決済が買いになるため、向きが逆になります。注文を出す前に、「この注文は新規か決済か」「買いか売りか」を確認すると、指定する価格の向きを間違えにくくなります。</p>
+<h2>逆指値は、指定した価格で約定するとは限らない</h2>
+<p>指値注文について、FX会社は「相場が大きく変動しても約定価格はあらかじめ指定した価格」と説明しています（指定した価格に週明けの始値が達した場合など、扱いが異なることがあります）。</p>
+<p>一方、逆指値注文については、「相場が大きく変動した場合には、約定レートが指定したレートよりも不利になる場合がある」と説明されています。逆指値は、指定した価格に達したときに注文が執行される仕組みのため、価格が一気に動くと、指定した価格を飛び越えたところで約定することがあります。</p>
+<p>金融先物取引業協会も、年末年始などで市場の流動性が著しく低下する場合などに、短い時間に急激に変動することがあり、相場急変時には損失拡大を抑えるためのロスカット機能が十分に働かず、預けた証拠金以上の損失が発生することがある、と説明しています。</p>
+<ul>
+<li>経済指標の発表の前後や、週明けなど、価格が飛びやすい時間帯を意識する</li>
+<li>逆指値を置いていれば、損失が指定した幅で必ず止まる、とは考えない</li>
+<li>週末をまたいでポジションを持つ場合は、週明けの価格の動きも考える</li>
+</ul>
+<p>価格が飛ぶ場面については、<a href="../../articles/fx-shihyo-mado/">経済指標の発表時と週明けの窓開けで、FXの注文に起きやすいこと</a>も参考にしてください。</p>
+<h2>注文の有効期限もあわせて確認する</h2>
+<p>指値や逆指値の注文には、有効期限があります。「当日限り」の損切りの逆指値は、翌日には消えてしまうことがあります。注文を出したあとは、注文の一覧で、価格と有効期限の両方を確認してください。</p>
+<p>利益確定の指値と損切りの逆指値を同時に出しておき、片方が約定したらもう片方を取り消す「OCO注文」や、価格に合わせて逆指値を動かす「トレール注文」もあります（<a href="../../articles/fx-trail-chumon/">FXのトレール注文（トレーリングストップ）とは。価格に合わせて決済の逆指値が動く仕組みと、使う前に確認すること</a>）。使える注文の種類や名称は、FX会社や取引ツールによって違います。</p>
+<h2>注文の前のチェックリスト</h2>
+<ol>
+<li>新規の注文か、決済の注文かを確認した</li>
+<li>買いか売りかを確認した</li>
+<li>指定する価格が、現在の価格より有利な側か不利な側かを確認した</li>
+<li>損切りの逆指値は、価格が飛んだときに指定した価格より不利に約定しうることを理解した</li>
+<li>有効期限を確認した</li>
+<li>注文を出したあと、注文の一覧で内容を確認した</li>
+</ol>
+<h2>注文方法を確認できる窓口の例</h2>
+<p><strong>広告（PR）。</strong>注文の種類や取引ルールを公式の案内で確認する窓口の一例として、<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCH+GDF8R6+1WP2+69WPU" target="_blank" rel="sponsored nofollow noopener noreferrer">DMM FX</a>、<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCL+12PA6Q+48D0+68EPE" target="_blank" rel="sponsored nofollow noopener noreferrer">FXTF</a>、<a href="https://px.a8.net/svt/ejp?a8mat=4BGO4J+EBLHQQ+3XCC+5YJRM" target="_blank" rel="sponsored nofollow noopener noreferrer">松井証券</a>があります。使える注文の種類や、約定のルールは会社によって違います（最新の内容は<span class="unverified">未確認</span>）。FXは為替の変動などにより、預けた証拠金を上回る損失が生じるおそれがあります。特定のサービスを勧めるものではなく、利益は保証できません。取引条件は公式サイトでご確認ください。</p>
+<p><strong>広告（PR）。</strong>指値・逆指値などの注文方法を公式の案内で確認する窓口の一例として、<a href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788795&pid=892777284" rel="nofollow sponsored"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3788795&pid=892777284" height="1" width="1" border="0">松井証券FX</a>もあります。FXは為替の変動などにより、預けた証拠金を上回る損失が生じるおそれがあります。特定のサービスを勧めるものではなく、利益は保証できません。取引条件は公式サイトでご確認ください。</p>
+
+<h2>よくある質問</h2>
+<p><strong>指値と逆指値は、何が違うのですか。</strong> 指値注文は現時点よりも有利な価格を指定する注文、逆指値注文は現時点よりも不利な価格を指定する注文です。買いと売りで、有利・不利の向きが逆になります。</p>
+<p><strong>損切りには、指値と逆指値のどちらを使いますか。</strong> 損切りは、持っているポジションを不利な価格で決済する注文なので、逆指値注文を使うのが一般的です。ただし、価格が飛んだときは、指定した価格より不利な価格で約定することがあります。</p>
+<p><strong>逆指値を置いておけば、損失は必ず指定した幅で止まりますか。</strong> いいえ。相場が大きく変動した場合、逆指値は指定した価格より不利な価格で約定することがあると、FX会社が説明しています。</p>
+<h2>まとめ</h2>
+<ul>
+<li>指値注文は現在より有利な価格、逆指値注文は現在より不利な価格を指定する注文</li>
+<li>買いでは指値が下、逆指値が上。売りでは逆になる</li>
+<li>決済では、利益確定に指値、損切りに逆指値を使うことが多い</li>
+<li>逆指値は、相場の急変時に指定した価格より不利な価格で約定することがある</li>
+<li>注文の有効期限もあわせて確認する</li>
+<li>最新の取引ルールは、各FX会社の公式ページでご確認ください</li>
+</ul>
+<h2>確認した公式案内（2026-12-16）</h2>
+<ul>
+<li>マネックス証券「注文の種類」（FX PLUS 取引ルール）</li>
+<li>金融先物取引業協会「FX取引に係る主なリスク」</li>
+</ul>
+        </div>
+        <p class="article-endnote">本記事は一般的な情報提供です。税務助言、投資助言、特定の商品・業者・求人の推奨ではありません。制度やサービス内容は変わることがあります。最新の公式情報を確認してください。確認できていない事項は「未確認」と表示しています。就職、収入、税負担の軽減、投資の利益、最安値などは保証できません。</p>
+        <section class="related"><h2>関連する記事</h2><ul><li><a href="../../articles/fx-spread-swap/">FXのスプレッドとスワップは、どこを公式で確認するか</a></li><li><a href="../../articles/fx-losscut-ijiritsu/">FXの証拠金維持率とロスカットは、何を止めて、何を止められないか</a></li><li><a href="../../articles/fx-benkyo-hon/">FXの勉強に役立つ本の選び方</a></li><li><a href="../../articles/fx-koza-kakunin/">FX口座を開く前に、取引単位・取引時間・登録情報を確認する</a></li></ul></section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul class="footer-nav">
+        <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/nisa/">新NISAの基礎</a></li>
+          <li><a href="../../categories/stock/">株と口座</a></li>
+          <li><a href="../../categories/fx/">FX</a></li>
+          <li><a href="../../categories/risk-tax/">リスクと税金</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+      </ul>
+      <nav class="sister-sites" aria-label="姉妹サイト">
+        <h2>姉妹サイト</h2>
+        <ul>
+        <li><a href="https://ats-business-hub.github.io/jitsumu-guide/">BON ZAM SHIBA｜働く人の実務ガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/travel-yoyaku-guide/">旅の予約ノート</a></li>
+        <li><a href="https://jobs.agtwn.com/">IT転職・社内SEガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/hikari-kaisen-guide/">光回線の申し込み前ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/hoken-sodan-guide/">保険相談の確認ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/online-school-guide/">オンラインスクールの申し込み前ノート</a></li>
+        </ul>
+      </nav>
+      <p>運営：BON ZAM SHIBA　｜　仕組みとリスクを先に整理する</p>
+      <p>記事内のリンクの一部には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）が含まれます。詳細は「プライバシー・広告」をご覧ください。</p>
+      <p>就職、転職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。制度や各サービスの条件は公式情報で確認してください。確認できていない事項は「未確認」と表示します。</p>
+      <p class="small">© 2026 BON ZAM SHIBA</p>
+    </div>
+  </footer>
+</body>
+</html>
