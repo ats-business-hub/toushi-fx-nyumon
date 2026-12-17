@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FXのBid（売値）とAsk（買値）の見方。買うとき・売るときに使う価格とスプレッドの関係｜はじめての投資・FX入門</title>
+  <meta name="description" content="FXを始めたばかりの人が「FX Bid Ask 意味」「Bid Ask どっちで買う」と調べたときに、FX会社の公式の説明（SBI FXトレード「BIDとASKとは？」、2026-12-17確認）をもとに整理します。FXの取引画面には1つの通貨ペアに対して2つの価格（2wayプライス）が表示され、Bidは自分が売るときの価格（売値）、Askは自分が買うときの価格（買値）であること、通常はAskのほうが高く、その差がスプレッドで取引のコストになること、買いの決済はBid、売りの決済はAskで行われること、注文や損益の確認でどちらの価格を見るかをまとめます。利益は保証しません。">
+  <meta name="robots" content="index,follow">
+  <meta property="og:title" content="FXのBid（売値）とAsk（買値）の見方。買うとき・売るときに使う価格とスプレッドの関係｜はじめての投資・FX入門">
+  <meta property="og:description" content="FXを始めたばかりの人が「FX Bid Ask 意味」「Bid Ask どっちで買う」と調べたときに、FX会社の公式の説明（SBI FXトレード「BIDとASKとは？」、2026-12-17確認）をもとに整理します。FXの取引画面には1つの通貨ペアに対して2つの価格（2wayプライス）が表示され、Bidは自分が売るときの価格（売値）、Askは自分が買うときの価格（買値）であること、通常はAskのほうが高く、その差がスプレッドで取引のコストになること、買いの決済はBid、売りの決済はAskで行われること、注文や損益の確認でどちらの価格を見るかをまとめます。利益は保証しません。">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://ats-business-hub.github.io/toushi-fx-nyumon/articles/fx-bid-ask-mikata/">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-desktop">
+      <div class="header-inner">
+        <a class="brand" href="../../">
+          <span class="mark">投</span>
+          <span class="brand-text">
+            <span class="brand-name">はじめての投資・FX入門</span>
+            <span class="brand-tag">仕組みとリスクを先に整理する</span>
+          </span>
+        </a>
+        <label class="nav-toggle" for="nav-check" aria-label="メニューを開く"><span></span></label>
+      </div>
+      <input type="checkbox" id="nav-check">
+      <nav class="site-nav" aria-label="主要">
+        <ul>
+          <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/nisa/">新NISAの基礎</a></li>
+          <li><a href="../../categories/stock/">株と口座</a></li>
+          <li><a href="../../categories/fx/">FX</a></li>
+          <li><a href="../../categories/risk-tax/">リスクと税金</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../editorial/">編集方針</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  
+  <main>
+    <article class="wrap">
+      <header class="article-header measure">
+        <nav class="crumbs" aria-label="パンくず"><a href="../../">トップ</a> ／ <a href="../../categories/fx/">FX</a> ／ FXのBid（売値）とAsk（買値）の見方。買うとき・売るときに使う価格とスプレッドの関係</nav>
+        <p class="kicker">FX</p>
+        <h1>FXのBid（売値）とAsk（買値）の見方。買うとき・売るときに使う価格とスプレッドの関係</h1>
+        <p class="meta">公開日（サイト原稿）：2026-12-17　記述の基準日：2026-12-17</p>
+      </header>
+      <div class="measure">
+        <p class="pr-notice"><strong>広告（PR）について。</strong>本記事には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）リンクが含まれます。リンク経由で申し込みや利用があった場合、運営者が紹介料を受け取ることがあります。リンクはテキストのみです。就職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。各サービスの対象条件・成果地点・料金は、申し込み前に公式ページで確認してください。 記事の作成方針は<a href="../../editorial/">編集方針</a>をご覧ください。</p>
+        <div class="article-body">
+          <p>FXの取引画面に並ぶ2つの価格のうち、<strong>Bid（ビッド）は自分が売るときの価格（売値）</strong>、<strong>Ask（アスク）は自分が買うときの価格（買値）</strong>です。通常はAskのほうがBidより高く、その差が<strong>スプレッド</strong>です。買ったポジションを決済するときは売ることになるため、Bidの価格で決済されます。</p>
+<p>この記事は、FX会社のSBI FXトレードによる公式の解説「BIDとASKとは？ FX取引の基本用語を解説」（2026-12-17確認）をもとに、<strong>BidとAskの見方と、取引のどの場面でどちらの価格を使うか</strong>を整理したものです。スプレッドを公式で確認する方法は<a href="../../articles/fx-spread-swap/">FXのスプレッドとスワップは、どこを公式で確認するか</a>、指値・逆指値の注文の違いは<a href="../../articles/fx-sashine-gyakusashine/">FXの指値注文と逆指値注文の違い。有利・不利な価格での使い方</a>で扱っています。表示のしかたや呼び方はFX会社と取引ツールによって違うため、自分が使う会社の説明も確認してください。</p>
+<h2>FXでは価格が2つ表示される</h2>
+<p>FXの取引画面には、1つの通貨ペアに対して2つの価格が表示されます。SBI FXトレードの説明では、これを「2wayプライス」と呼び、2つの価格の名前がBidとAskです。</p>
+<table>
+<thead>
+<tr>
+<th>表示</th>
+<th>意味</th>
+<th>自分の取引では</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bid（ビッド）</td>
+<td>売値</td>
+<td>自分が<strong>売る</strong>ときの価格</td>
+</tr>
+<tr>
+<td>Ask（アスク）</td>
+<td>買値</td>
+<td>自分が<strong>買う</strong>ときの価格</td>
+</tr>
+</tbody>
+</table>
+<p>取引ツールによっては、「売」「買」と表示されていたり、Bid（売値）・Ask（買値）と並べて表示されていたりします。FX会社の側から見ると逆（Bidは会社が買う価格）になるため、説明によって書き方が違って見えることがありますが、<strong>自分が売るのがBid、買うのがAsk</strong>と覚えておけば迷いません。</p>
+<h2>BidとAskの差がスプレッド</h2>
+<p>2wayプライスでは、通常、<strong>AskのほうがBidより高く</strong>設定されています。この差がスプレッドです。</p>
+<p>SBI FXトレードの説明にある例では、Bid（売値）が145.32円、Ask（買値）が145.35円のとき、スプレッドは0.03円（3銭）です。</p>
+<p>買ってすぐに売ると、高いAskで買って安いBidで売ることになるため、価格が動いていなければスプレッドの分だけ損失になります。スプレッドが「取引のコスト」といわれるのはこのためです。スプレッドは通貨ペアやFX会社によって違い、相場が大きく動くときや取引が少ない時間帯には広がることがあります。</p>
+<h2>新規と決済で使う価格</h2>
+<table>
+<thead>
+<tr>
+<th>取引</th>
+<th>新規注文</th>
+<th>決済注文</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>買い（ロング）</td>
+<td>Askで買う</td>
+<td>Bidで売って決済</td>
+</tr>
+<tr>
+<td>売り（ショート）</td>
+<td>Bidで売る</td>
+<td>Askで買って決済</td>
+</tr>
+</tbody>
+</table>
+<p>買いのポジションを持っているときの含み損益は、「いまBidで売ったらいくらか」で見ることになります。売りのポジションなら、「いまAskで買い戻したらいくらか」です。1pipsあたりの損益の計算は<a href="../../articles/fx-pips-soneki/">FXのpipsと損益の計算。注文の前に、1pips動いたらいくら増減するかを確かめる</a>で扱っています。</p>
+<h2>注文や損益の確認で気をつけたい点</h2>
+<ul>
+<li><strong>チャートの価格</strong>：チャートがBidとAskのどちらの価格で描かれているかは、ツールや設定によって違う。チャートの線に触れたのに注文が約定しない、と感じたときは、どちらの価格で表示しているかを確認する</li>
+<li><strong>指値・逆指値</strong>：買いの決済の指値や逆指値は売りの注文なので、Bidが指定した価格に達したかで判断されることが多い。具体的な約定のルールはFX会社の説明で確認する</li>
+<li><strong>ロスカット</strong>：証拠金維持率の計算に使う評価損益の計算方法や、ロスカットの判定のルールは、各社の説明で確認する（<a href="../../articles/fx-losscut-ijiritsu/">FXの証拠金維持率とロスカットは、何を止めて、何を止められないか</a>）</li>
+<li><strong>スプレッドが広がる時間帯</strong>：早朝や経済指標の発表の前後などは、BidとAskの差が広がることがある</li>
+</ul>
+<h2>取引の前に確認するチェックリスト</h2>
+<ol>
+<li>取引ツールで、Bid（売）とAsk（買）がどこに表示されているかを確認した</li>
+<li>使う通貨ペアの、ふだんのスプレッドを公式の案内で確認した</li>
+<li>チャートがどちらの価格で描かれているかを確認した</li>
+<li>決済の注文が、どちらの価格で判定されるかを公式の説明で確認した</li>
+<li>取引する数量と、許容できる損失の額を決めた</li>
+</ol>
+<h2>FX会社の公式の説明を確認する窓口の例</h2>
+<p><strong>広告（PR）。</strong>BidとAskの表示や、スプレッドの案内を公式で確認する窓口の一例として、<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCH+GDF8R6+1WP2+69WPU" target="_blank" rel="sponsored nofollow noopener noreferrer">DMM FX</a>、<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCL+12PA6Q+48D0+68EPE" target="_blank" rel="sponsored nofollow noopener noreferrer">FXTF</a>、<a href="https://px.a8.net/svt/ejp?a8mat=4BGO4J+EBLHQQ+3XCC+5YJRM" target="_blank" rel="sponsored nofollow noopener noreferrer">松井証券</a>があります。表示のしかたやスプレッド、約定のルールは会社によって違います。FXは為替の変動などにより、預けた証拠金を上回る損失が生じるおそれがあります。特定のサービスを勧めるものではなく、利益は保証できません。取引条件は公式サイトでご確認ください。</p>
+<p><strong>広告（PR）。</strong>取引画面の価格の表示を公式の案内で確認する窓口の一例として、<a href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788795&pid=892777284" rel="nofollow sponsored"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3788795&pid=892777284" height="1" width="1" border="0">松井証券FX</a>もあります。FXは為替の変動などにより、預けた証拠金を上回る損失が生じるおそれがあります。特定のサービスを勧めるものではなく、利益は保証できません。取引条件は公式サイトでご確認ください。</p>
+
+<h2>よくある質問</h2>
+<p><strong>FXで買うときは、BidとAskのどちらの価格ですか。</strong> 買うときはAsk（買値）です。売るときはBid（売値）です。買ったポジションを決済するときは売ることになるため、Bidで決済されます。</p>
+<p><strong>BidとAskの差は何ですか。</strong> スプレッドです。通常はAskのほうが高く、その差が取引のコストになります。スプレッドは通貨ペアや会社、時間帯によって違います。</p>
+<p><strong>チャートの価格に届いたのに、指値が約定しませんでした。</strong> チャートがBidで描かれていて、注文がAskで判定される場合などは、チャート上は届いているように見えても約定しないことがあります。どちらの価格で表示・判定しているかを、使っているFX会社の説明で確認してください。</p>
+<h2>まとめ</h2>
+<ul>
+<li>Bidは自分が売るときの価格（売値）、Askは自分が買うときの価格（買値）</li>
+<li>通常はAskのほうが高く、その差がスプレッド（取引のコスト）</li>
+<li>買いはAskで新規・Bidで決済、売りはBidで新規・Askで決済</li>
+<li>チャートや注文の判定にどちらの価格を使うかは、会社とツールの説明で確認する</li>
+<li>最新の取引条件は、各FX会社の公式サイトで確認する</li>
+</ul>
+<h2>確認した公式の説明（2026-12-17）</h2>
+<ul>
+<li>SBI FXトレード「BIDとASKとは？ FX取引の基本用語を解説」（2025年6月17日）</li>
+</ul>
+        </div>
+        <p class="hub-back"><a href="../../matome/fx/">まとめ：FX</a></p>
+        <p class="article-endnote">本記事は一般的な情報提供です。税務助言、投資助言、特定の商品・業者・求人の推奨ではありません。制度やサービス内容は変わることがあります。最新の公式情報を確認してください。就職、収入、税負担の軽減、投資の利益、最安値などは保証できません。</p>
+        <section class="related"><h2>関連する記事</h2><ul><li><a href="../../articles/fx-spread-swap/">FXのスプレッドとスワップは、どこを公式で確認するか</a></li><li><a href="../../articles/fx-losscut-ijiritsu/">FXの証拠金維持率とロスカットは、何を止めて、何を止められないか</a></li><li><a href="../../articles/fx-benkyo-hon/">FXの勉強に役立つ本の選び方</a></li><li><a href="../../articles/fx-koza-kakunin/">FX口座を開く前に、取引単位・取引時間・登録情報を確認する</a></li></ul></section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul class="footer-nav">
+        <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/nisa/">新NISAの基礎</a></li>
+          <li><a href="../../categories/stock/">株と口座</a></li>
+          <li><a href="../../categories/fx/">FX</a></li>
+          <li><a href="../../categories/risk-tax/">リスクと税金</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../editorial/">編集方針</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+      </ul>
+      <nav class="sister-sites" aria-label="姉妹サイト">
+        <h2>姉妹サイト</h2>
+        <ul>
+        <li><a href="https://ats-business-hub.github.io/jitsumu-guide/">BON ZAM SHIBA｜働く人の実務ガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/travel-yoyaku-guide/">旅の予約ノート</a></li>
+        <li><a href="https://jobs.agtwn.com/">IT転職・社内SEガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/hikari-kaisen-guide/">光回線の申し込み前ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/hoken-sodan-guide/">保険相談の確認ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/online-school-guide/">オンラインスクールの申し込み前ノート</a></li>
+        </ul>
+      </nav>
+      <p>運営：BON ZAM SHIBA　｜　仕組みとリスクを先に整理する</p>
+      <p>記事内のリンクの一部には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）が含まれます。詳細は「プライバシー・広告」をご覧ください。</p>
+      <p>就職、転職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。制度や各サービスの条件は公式情報で確認してください。</p>
+      <p class="small">© 2026 BON ZAM SHIBA</p>
+    </div>
+  </footer>
+</body>
+</html>
