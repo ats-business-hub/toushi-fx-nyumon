@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FXのIFD・OCO・IFO注文の違いと使い方。新規注文と利確・損切りを予約する仕組み｜はじめての投資・FX入門</title>
+  <meta name="description" content="FXの注文方法で「IFD OCO IFO 違い」「IFDOCO 使い方」と調べたときに、松井証券の公式FAQとSBI FXトレードの公式解説（2026-12-18確認）をもとに整理します。IFDは新規と決済をセットで予約する注文、OCOは2つの注文を同時に出して片方が約定するともう片方が自動取消になる注文、IFO（IFDOCO）は新規約定後に利確の指値と損切りの逆指値をOCOで発注する注文であること、使い分けの場面、逆指値で指定価格どおり約定しない場合がある点など注意点をまとめます。利益は保証しません。">
+  <meta name="robots" content="index,follow">
+  <meta property="og:title" content="FXのIFD・OCO・IFO注文の違いと使い方。新規注文と利確・損切りを予約する仕組み｜はじめての投資・FX入門">
+  <meta property="og:description" content="FXの注文方法で「IFD OCO IFO 違い」「IFDOCO 使い方」と調べたときに、松井証券の公式FAQとSBI FXトレードの公式解説（2026-12-18確認）をもとに整理します。IFDは新規と決済をセットで予約する注文、OCOは2つの注文を同時に出して片方が約定するともう片方が自動取消になる注文、IFO（IFDOCO）は新規約定後に利確の指値と損切りの逆指値をOCOで発注する注文であること、使い分けの場面、逆指値で指定価格どおり約定しない場合がある点など注意点をまとめます。利益は保証しません。">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://ats-business-hub.github.io/toushi-fx-nyumon/articles/fx-ifd-oco-ifo/">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-desktop">
+      <div class="header-inner">
+        <a class="brand" href="../../">
+          <span class="mark">投</span>
+          <span class="brand-text">
+            <span class="brand-name">はじめての投資・FX入門</span>
+            <span class="brand-tag">仕組みとリスクを先に整理する</span>
+          </span>
+        </a>
+        <label class="nav-toggle" for="nav-check" aria-label="メニューを開く"><span></span></label>
+      </div>
+      <input type="checkbox" id="nav-check">
+      <nav class="site-nav" aria-label="主要">
+        <ul>
+          <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/nisa/">新NISAの基礎</a></li>
+          <li><a href="../../categories/stock/">株と口座</a></li>
+          <li><a href="../../categories/fx/">FX</a></li>
+          <li><a href="../../categories/risk-tax/">リスクと税金</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../editorial/">編集方針</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  
+  <main>
+    <article class="wrap">
+      <header class="article-header measure">
+        <nav class="crumbs" aria-label="パンくず"><a href="../../">トップ</a> ／ <a href="../../categories/fx/">FX</a> ／ FXのIFD・OCO・IFO注文の違いと使い方。新規注文と利確・損切りを予約する仕組み</nav>
+        <p class="kicker">FX</p>
+        <h1>FXのIFD・OCO・IFO注文の違いと使い方。新規注文と利確・損切りを予約する仕組み</h1>
+        <p class="meta">公開日（サイト原稿）：2026-12-18　記述の基準日：2026-12-18</p>
+      </header>
+      <div class="measure">
+        <p class="pr-notice"><strong>広告（PR）について。</strong>本記事には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）リンクが含まれます。リンク経由で申し込みや利用があった場合、運営者が紹介料を受け取ることがあります。リンクはテキストのみです。就職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。各サービスの対象条件・成果地点・料金は、申し込み前に公式ページで確認してください。 記事の作成方針は<a href="../../editorial/">編集方針</a>をご覧ください。</p>
+        <div class="article-body">
+          <p>FXの予約注文のうち、<strong>IFD（イフダン）は「新規＋決済1つ」</strong>、<strong>OCO（オーシーオー）は「2つの注文を同時発注し、片方が約定するともう片方を自動取消」</strong>、<strong>IFO（IFDOCO）は「IFDとOCOの組み合わせ（新規＋利確と損切りの2つ）」</strong>です。画面を見続けられない時間でも、あらかじめ決めた価格で新規や決済を出しておけます。</p>
+<p>この記事は、松井証券の公式FAQ「FXのIFO注文（IFD＋OCO）とは何ですか。」（2025年9月17日更新）およびSBI FXトレードの公式解説「OCO注文の活用方法」「IFD注文の活用方法」「IFDOCO注文の活用方法」（いずれも2026-12-18確認）をもとに、<strong>3つの注文方法の違いと使い分け、発注前に確認すべき注意点</strong>を整理したものです。基礎となる指値・逆指値の違いは<a href="../../articles/fx-sashine-gyakusashine/">FXの指値注文と逆指値注文の違い。有利・不利な価格での使い方</a>、売値（Bid）と買値（Ask）の見方は<a href="../../articles/fx-bid-ask-mikata/">FXのBid（売値）とAsk（買値）の見方。買うとき・売るときに使う価格とスプレッドの関係</a>、注文の有効期限は<a href="../../articles/fx-chumon-yuko-kigen/">FXの注文の有効期限（当日限り・週末まで・無期限・日時指定）。出した注文がいつまで残り、いつ消えるかを確認する</a>で扱っています。名称や入力できる値幅はFX会社によって異なるため、使う会社の取引ルールも確認してください。</p>
+<h2>3つの注文方法の違いを一覧で比較</h2>
+<table>
+<thead>
+<tr>
+<th>注文方法</th>
+<th>略称の意味</th>
+<th>仕組み</th>
+<th>主な使いどころ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IFD注文</td>
+<td>If Done（もし成立したら）</td>
+<td>新規注文と決済注文の2つをセットで予約。新規が約定すると決済注文が有効になる</td>
+<td>新規の価格と、利確または損切りのどちらか1つを同時に決めたいとき</td>
+</tr>
+<tr>
+<td>OCO注文</td>
+<td>One Cancels the Other</td>
+<td>2つの注文を同時に発注し、片方が約定するともう片方が自動でキャンセルされる</td>
+<td>保有中のポジションに、利確（指値）と損切り（逆指値）を両方置きたいとき</td>
+</tr>
+<tr>
+<td>IFO注文（IFDOCO）</td>
+<td>IFD＋OCO</td>
+<td>新規注文が約定したあと、利確と損切りの2つの決済注文（OCO）が自動で発注される</td>
+<td>新規から利確・損切りまでを一括で予約しておきたいとき</td>
+</tr>
+</tbody>
+</table>
+<h2>IFD注文の仕組みと使い方</h2>
+<p>SBI FXトレードの説明では、IFD注文は<strong>新規注文と決済注文をセットで同時に発注する注文方法</strong>です。新規注文が約定しない限り、決済注文は有効になりません。</p>
+<ul>
+<li><strong>新規＋利確（指値）の例</strong>：現在価格が150円のとき、「149円に下がったら新規買い、その後151円に上がったら決済売り」と予約する</li>
+<li><strong>新規＋損切り（逆指値）の例</strong>：現在価格が150.5円のとき、「150円で新規買い、想定に反して149円に下がったら決済売り」と予約する</li>
+</ul>
+<p>IFD注文だけでは、決済側に「利確」か「損切り」のどちらか一方しか置けません。新規の約定後に、もう一方の注文を追加する手間を省きたいときに使うのがIFO注文です。</p>
+<h2>OCO注文の仕組みと使い方</h2>
+<p>SBI FXトレードの説明では、OCO注文は<strong>2つの注文を同時に発注し、片方の注文が約定するともう片方が自動的にキャンセルされる注文方法</strong>です。新規注文にも決済注文にも使えます。</p>
+<ul>
+<li><strong>決済注文での例</strong>：150円の買いポジションを持っているとき、「151円になったら利益確定の売り（指値）」と「149円になったら損失確定の売り（逆指値）」を同時に出しておく</li>
+<li><strong>新規注文での例</strong>：現在価格が150円のとき、「151円になったら新規売り」「149円になったら新規買い」の2つを同時に出しておく</li>
+</ul>
+<p>すでにポジションを持っている状態で、利益確定と損失限定のラインを両方設定しておけるため、相場を見られない時間帯のリスク管理に使われます。</p>
+<h2>IFO注文（IFDOCO注文）の仕組みと使い方</h2>
+<p>松井証券のFAQでは、IFO注文（IFD＋OCO）は<strong>新規注文を発注すると同時に、その新規注文に対する2種類の決済注文（OCO注文）を予約しておく注文方法</strong>と説明されています。画面上では「IFDOCO」と表記される会社もあります。</p>
+<p>松井証券の例に沿って流れを見ると、次のようになります。</p>
+<ol>
+<li><strong>1次注文（新規）</strong>：買（Ask）レートが109.050円のとき、指値「109.000円」で新規買いを予約する</li>
+<li><strong>2次注文（決済OCO）</strong>：同時に、益出し価格（売・指値）「110.000円」と損切り価格（売・逆指値）「108.000円」を設定する</li>
+<li><strong>新規約定後</strong>：109.000円で新規買いが約定すると、110.000円の指値と108.000円の逆指値が自動で有効になる</li>
+<li><strong>どちらか約定</strong>：110.000円に達すれば指値が約定して逆指値は取消され、108.000円に達すれば逆指値が約定して指値は取消される</li>
+</ol>
+<h2>発注前に確認しておきたい注意点</h2>
+<ul>
+<li><strong>逆指値は指定価格どおり約定しない場合がある</strong>：松井証券のFAQでも、損切りの逆指値注文はレート到達時点で価格を指定しない注文が発注されるため、指定した損切り価格で約定しない場合があると案内されている。相場急変時のずれ（スリッページ）は<a href="../../articles/fx-slippage-yakujo/">FXのスリッページとは。成行・逆指値の注文で、約定価格が見ていた価格とずれる理由と、注文の前に確認すること</a>でも確認できる</li>
+<li><strong>指定できる値幅やスプレッドの制限</strong>：松井証券の案内では、損切り幅・損切り価格にスプレッド幅より小さい値は入力できず、通貨ペアごとに指定可能な最小幅（例：多くの通貨ペアで1pips以上など）が定められている。具体的な制限はFX会社ごとに異なる</li>
+<li><strong>判定に使う価格（Bid／Ask）</strong>：売注文は売（Bid）レート、買注文は買（Ask）レートで判定されるのが一般的。チャート表示と実際の約定判定価格の違いを事前に確認する</li>
+<li><strong>注文の有効期限</strong>：当日限り・週末まで・無期限など、会社や注文種別によって選べる期限が違う。意図せず失効していないか確認する</li>
+</ul>
+<h2>FX会社の取引ルールを確認する窓口の例</h2>
+<p><strong>広告（PR）。</strong>IFD・OCO・IFO（IFDOCO）の画面表記や発注条件を公式で確認する窓口の一例として、<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCH+GDF8R6+1WP2+69WPU" target="_blank" rel="sponsored nofollow noopener noreferrer">DMM FX</a>、<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCL+12PA6Q+48D0+68EPE" target="_blank" rel="sponsored nofollow noopener noreferrer">FXTF</a>、<a href="https://px.a8.net/svt/ejp?a8mat=4BGO4J+EBLHQQ+3XCC+5YJRM" target="_blank" rel="sponsored nofollow noopener noreferrer">松井証券</a>があります。注文の呼び方、指定できる最小値幅、有効期限、約定ルールは会社によって異なります。FXは為替の変動などにより、預けた証拠金を上回る損失が生じるおそれがあります。特定のサービスを勧めるものではなく、利益は保証できません。最新の取引条件は公式サイトでご確認ください。</p>
+<p><strong>広告（PR）。</strong>IFO（IFDOCO）を含むFXの注文ルールを公式の案内で確認する窓口の一例として、<a href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788795&pid=892777284" rel="nofollow sponsored"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3788795&pid=892777284" height="1" width="1" border="0">松井証券FX</a>もあります。FXは為替の変動などにより、預けた証拠金を上回る損失が生じるおそれがあります。特定のサービスを勧めるものではなく、利益は保証できません。取引条件は公式サイトでご確認ください。</p>
+
+<h2>よくある質問</h2>
+<p><strong>IFOとIFDOCOは別の注文ですか。</strong> 同じ仕組みを指します。IFD（イフダン）とOCO（オーシーオー）を組み合わせた注文で、FX会社や取引ツールによって「IFO」「IFDOCO（イフダンオーシーオー）」など表記が異なります。</p>
+<p><strong>IFD注文で、新規注文が約定しなかったら決済注文はどうなりますか。</strong> 決済注文は有効になりません。新規注文が約定して初めて、予約しておいた決済注文が有効になる仕組みです。</p>
+<p><strong>IFO注文の損切り逆指値を置いておけば、必ず指定価格で損切りできますか。</strong> 必ず指定価格で約定するとは限りません。相場が急変したときや週明けの窓開けなどでは、指定した価格からずれたレートで約定する場合があります。</p>
+<h2>まとめ</h2>
+<ul>
+<li>IFDは「新規＋決済1つ」、OCOは「2つの注文の片方約定で自動取消」、IFO（IFDOCO）は「新規＋決済2つ（利確と損切り）」</li>
+<li>すでにポジションがあるときはOCO、新規から利確・損切りまでまとめて置くときはIFOが使いやすい</li>
+<li>損切りの逆指値は指定価格どおりに約定しない場合があり、最小値幅やスプレッドの入力制限もある</li>
+<li>画面の名称・有効期限・判定価格（Bid／Ask）は、利用するFX会社の公式サイトで確認する</li>
+</ul>
+<h2>確認した公式案内（2026-12-18）</h2>
+<ul>
+<li>松井証券 FAQ「FXのIFO注文（IFD＋OCO）とは何ですか。」（2025年9月17日更新）</li>
+<li>SBI FXトレード「OCO注文の活用方法」「IFD注文の活用方法」「IFDOCO注文の活用方法」</li>
+</ul>
+        </div>
+        <p class="hub-back"><a href="../../matome/fx/">まとめ：FX</a></p>
+        <p class="article-endnote">本記事は一般的な情報提供です。税務助言、投資助言、特定の商品・業者・求人の推奨ではありません。制度やサービス内容は変わることがあります。最新の公式情報を確認してください。就職、収入、税負担の軽減、投資の利益、最安値などは保証できません。</p>
+        <section class="related"><h2>関連する記事</h2><ul><li><a href="../../articles/fx-spread-swap/">FXのスプレッドとスワップは、どこを公式で確認するか</a></li><li><a href="../../articles/fx-losscut-ijiritsu/">FXの証拠金維持率とロスカットは、何を止めて、何を止められないか</a></li><li><a href="../../articles/fx-benkyo-hon/">FXの勉強に役立つ本の選び方</a></li><li><a href="../../articles/fx-koza-kakunin/">FX口座を開く前に、取引単位・取引時間・登録情報を確認する</a></li></ul></section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul class="footer-nav">
+        <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/nisa/">新NISAの基礎</a></li>
+          <li><a href="../../categories/stock/">株と口座</a></li>
+          <li><a href="../../categories/fx/">FX</a></li>
+          <li><a href="../../categories/risk-tax/">リスクと税金</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../editorial/">編集方針</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+      </ul>
+      <nav class="sister-sites" aria-label="姉妹サイト">
+        <h2>姉妹サイト</h2>
+        <ul>
+        <li><a href="https://ats-business-hub.github.io/jitsumu-guide/">BON ZAM SHIBA｜働く人の実務ガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/travel-yoyaku-guide/">旅の予約ノート</a></li>
+        <li><a href="https://jobs.agtwn.com/">IT転職・社内SEガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/hikari-kaisen-guide/">光回線の申し込み前ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/hoken-sodan-guide/">保険相談の確認ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/online-school-guide/">オンラインスクールの申し込み前ノート</a></li>
+        </ul>
+      </nav>
+      <p>運営：BON ZAM SHIBA　｜　仕組みとリスクを先に整理する</p>
+      <p>記事内のリンクの一部には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）が含まれます。詳細は「プライバシー・広告」をご覧ください。</p>
+      <p>就職、転職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。制度や各サービスの条件は公式情報で確認してください。</p>
+      <p class="small">© 2026 BON ZAM SHIBA</p>
+    </div>
+  </footer>
+</body>
+</html>
