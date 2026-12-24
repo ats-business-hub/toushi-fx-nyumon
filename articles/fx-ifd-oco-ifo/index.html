@@ -4,13 +4,45 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FXのIFD・OCO・IFO注文の違いと使い方。新規注文と利確・損切りを予約する仕組み｜はじめての投資・FX入門</title>
-  <meta name="description" content="FXの注文方法で「IFD OCO IFO 違い」「IFDOCO 使い方」と調べたときに、松井証券の公式FAQとSBI FXトレードの公式解説（2026-12-18確認）をもとに整理します。IFDは新規と決済をセットで予約する注文、OCOは2つの注文を同時に出して片方が約定するともう片方が自動取消になる注文、IFO（IFDOCO）は新規約定後に利確の指値と損切りの逆指値をOCOで発注する注文であること、使い分けの場面、逆指値で指定価格どおり約定しない場合がある点など注意点をまとめます。利益は保証しません。">
+  <meta name="description" content="FXのIFD注文は新規＋決済1つ、OCO注文は2つの注文を同時に出して片方が約定するともう片方を自動取消、IFO（IFDOCO）注文はIFDとOCOの組み合わせです。3つの違いと使い方を整理しました。">
   <meta name="robots" content="index,follow">
   <meta property="og:title" content="FXのIFD・OCO・IFO注文の違いと使い方。新規注文と利確・損切りを予約する仕組み｜はじめての投資・FX入門">
-  <meta property="og:description" content="FXの注文方法で「IFD OCO IFO 違い」「IFDOCO 使い方」と調べたときに、松井証券の公式FAQとSBI FXトレードの公式解説（2026-12-18確認）をもとに整理します。IFDは新規と決済をセットで予約する注文、OCOは2つの注文を同時に出して片方が約定するともう片方が自動取消になる注文、IFO（IFDOCO）は新規約定後に利確の指値と損切りの逆指値をOCOで発注する注文であること、使い分けの場面、逆指値で指定価格どおり約定しない場合がある点など注意点をまとめます。利益は保証しません。">
+  <meta property="og:description" content="FXのIFD注文は新規＋決済1つ、OCO注文は2つの注文を同時に出して片方が約定するともう片方を自動取消、IFO（IFDOCO）注文はIFDとOCOの組み合わせです。3つの違いと使い方を整理しました。">
   <meta property="og:type" content="article">
   <link rel="canonical" href="https://ats-business-hub.github.io/toushi-fx-nyumon/articles/fx-ifd-oco-ifo/">
   <link rel="stylesheet" href="../../assets/css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "IFOとIFDOCOは別の注文ですか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "同じ仕組みを指します。IFD（イフダン）とOCO（オーシーオー）を組み合わせた注文で、FX会社や取引ツールによって「IFO」「IFDOCO（イフダンオーシーオー）」など表記が異なります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "IFD注文で、新規注文が約定しなかったら決済注文はどうなりますか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "決済注文は有効になりません。新規注文が約定して初めて、予約しておいた決済注文が有効になる仕組みです。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "IFO注文の損切り逆指値を置いておけば、必ず指定価格で損切りできますか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "必ず指定価格で約定するとは限りません。相場が急変したときや週明けの窓開けなどでは、指定した価格からずれたレートで約定する場合があります。"
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -52,6 +84,7 @@
       </header>
       <div class="measure">
         <p class="pr-notice"><strong>広告（PR）について。</strong>本記事には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）リンクが含まれます。リンク経由で申し込みや利用があった場合、運営者が紹介料を受け取ることがあります。リンクはテキストのみです。就職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。各サービスの対象条件・成果地点・料金は、申し込み前に公式ページで確認してください。 記事の作成方針は<a href="../../editorial/">編集方針</a>をご覧ください。</p>
+        <p class="pr-notice"><strong>先に答え。</strong>FXの予約注文のうち、IFD（イフダン）は「新規＋決済1つ」、OCO（オーシーオー）は「2つの注文を同時に出し、片方が約定するともう片方を自動で取り消す」、IFO（IFDOCO）は「IFDとOCOの組み合わせ（新規＋利確と損切りの2つ）」です。</p>
         <div class="article-body">
           <p>FXの予約注文のうち、<strong>IFD（イフダン）は「新規＋決済1つ」</strong>、<strong>OCO（オーシーオー）は「2つの注文を同時発注し、片方が約定するともう片方を自動取消」</strong>、<strong>IFO（IFDOCO）は「IFDとOCOの組み合わせ（新規＋利確と損切りの2つ）」</strong>です。画面を見続けられない時間でも、あらかじめ決めた価格で新規や決済を出しておけます。</p>
 <p>この記事は、松井証券の公式FAQ「FXのIFO注文（IFD＋OCO）とは何ですか。」（2025年9月17日更新）およびSBI FXトレードの公式解説「OCO注文の活用方法」「IFD注文の活用方法」「IFDOCO注文の活用方法」（いずれも2026-12-18確認）をもとに、<strong>3つの注文方法の違いと使い分け、発注前に確認すべき注意点</strong>を整理したものです。基礎となる指値・逆指値の違いは<a href="../../articles/fx-sashine-gyakusashine/">FXの指値注文と逆指値注文の違い。有利・不利な価格での使い方</a>、売値（Bid）と買値（Ask）の見方は<a href="../../articles/fx-bid-ask-mikata/">FXのBid（売値）とAsk（買値）の見方。買うとき・売るときに使う価格とスプレッドの関係</a>、注文の有効期限は<a href="../../articles/fx-chumon-yuko-kigen/">FXの注文の有効期限（当日限り・週末まで・無期限・日時指定）。出した注文がいつまで残り、いつ消えるかを確認する</a>で扱っています。名称や入力できる値幅はFX会社によって異なるため、使う会社の取引ルールも確認してください。</p>
