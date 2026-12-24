@@ -4,13 +4,53 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FXの取引数量（ロット）の決め方｜許容損失額から逆算｜はじめての投資・FX入門</title>
-  <meta name="description" content="FXの注文画面で「何通貨（何ロット）で注文するか」を、口座の残高の大きさだけで決めると、想定より大きな損失になりやすくなります。1回の取引で許容する損失額と、決済の逆指値までの値幅から数量を逆算する考え方、1ロットの通貨数が会社で違う点、必要証拠金と証拠金維持率の確かめ方を整理します。利益や損失の限定は保証しません。">
+  <meta name="description" content="FXの取引数量は、相場が逆に動いたときに受け入れられる損失の範囲から決めます。注文の前に確かめたい考え方と順番を整理しました。">
   <meta name="robots" content="index,follow">
   <meta property="og:title" content="FXの取引数量（ロット）の決め方｜許容損失額から逆算｜はじめての投資・FX入門">
-  <meta property="og:description" content="FXの注文画面で「何通貨（何ロット）で注文するか」を、口座の残高の大きさだけで決めると、想定より大きな損失になりやすくなります。1回の取引で許容する損失額と、決済の逆指値までの値幅から数量を逆算する考え方、1ロットの通貨数が会社で違う点、必要証拠金と証拠金維持率の確かめ方を整理します。利益や損失の限定は保証しません。">
+  <meta property="og:description" content="FXの取引数量は、相場が逆に動いたときに受け入れられる損失の範囲から決めます。注文の前に確かめたい考え方と順番を整理しました。">
   <meta property="og:type" content="article">
   <link rel="canonical" href="https://ats-business-hub.github.io/toushi-fx-nyumon/articles/fx-torihiki-suryo/">
   <link rel="stylesheet" href="../../assets/css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "口座の資金が多ければ、数量を増やしても安全ですか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "資金が多くても、数量を増やせば1pipsあたりの損益が大きくなります。安全かどうかは、許容する損失額と逆指値の位置から考えてください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "逆指値を入れておけば、損失は計算どおりに収まりますか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "相場が急に動いたときや、週明けの窓開けでは、逆指値より不利な価格で約定することがあります。計算した額より損失が大きくなることがあります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "複数の通貨ペアを同時に持つときは、どう考えますか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "それぞれの許容損失額を足した合計が、口座全体で受け入れられる額かを確認してください。証拠金維持率は口座全体で計算されることが一般的です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "数量を途中で減らせますか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "多くの会社で、ポジションの一部だけを決済できます。一部決済の方法と最小単位は、取引ルールで確認してください。"
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -52,6 +92,7 @@
       </header>
       <div class="measure">
         <p class="pr-notice"><strong>広告（PR）について。</strong>本記事には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）リンクが含まれます。リンク経由で申し込みや利用があった場合、運営者が紹介料を受け取ることがあります。リンクはテキストのみです。就職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。各サービスの対象条件・成果地点・料金は、申し込み前に公式ページで確認してください。 記事の作成方針は<a href="../../editorial/">編集方針</a>をご覧ください。</p>
+        <p class="pr-notice"><strong>先に答え。</strong>FXの取引数量は、「口座にお金があるから」「前回と同じだから」ではなく、相場が逆に動いたときに、自分が受け入れられる損失の範囲に収まるかどうかで決めるのが基本です。数量が大きいほど、同じ値動きでも損益の増減は大きくなります。</p>
         <div class="article-body">
 <p class="next-step-jump"><a href="#next-step">▶ 比べる点と窓口の例は「次のステップ」へ（広告を含みます）</a></p>
           <p>FXの注文画面には、通貨ペアと売買の向きのほかに「数量」を入れる欄があります。ここを「口座にお金があるから」「前回と同じだから」で決めていると、相場が逆に動いたときの損失が、自分の想定を大きく超えることがあります。</p>
