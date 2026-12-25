@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>EA（自動売買）とは？有名なFX手法をルール化した参考ツールMethodKitの紹介｜はじめての投資・FX入門</title>
-  <meta name="description" content="EA（自動売買）の仕組みとバックテストの限界を整理し、運営者が販売するMethodKit（よく知られたFX手法をルール化した参考用のツール）を紹介します。店頭FXは元本も利益も保証されず、証拠金を上回る損失があり得ます。特定の商品の購入を勧めるものではありません。">
+  <meta name="description" content="EA（自動売買）は、MT5やMT4の上で、決めたルールに従って発注や決済などを自動で行うプログラムです。ルールに書かれていない状況は自分で判断せず、バックテストの過去の結果は将来の結果を保証しません。あわせて、運営者が作成したEA集「MethodKit」を紹介します。">
   <meta name="robots" content="index,follow">
   <meta property="og:title" content="EA（自動売買）とは？有名なFX手法をルール化した参考ツールMethodKitの紹介｜はじめての投資・FX入門">
-  <meta property="og:description" content="EA（自動売買）の仕組みとバックテストの限界を整理し、運営者が販売するMethodKit（よく知られたFX手法をルール化した参考用のツール）を紹介します。店頭FXは元本も利益も保証されず、証拠金を上回る損失があり得ます。特定の商品の購入を勧めるものではありません。">
+  <meta property="og:description" content="EA（自動売買）は、MT5やMT4の上で、決めたルールに従って発注や決済などを自動で行うプログラムです。ルールに書かれていない状況は自分で判断せず、バックテストの過去の結果は将来の結果を保証しません。あわせて、運営者が作成したEA集「MethodKit」を紹介します。">
   <meta property="og:type" content="article">
   <link rel="canonical" href="https://ats-business-hub.github.io/toushi-fx-nyumon/articles/fx-ea-methodkit/">
   <link rel="stylesheet" href="../../assets/css/style.css">
@@ -22,6 +22,46 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "はじめての投資・FX入門", "item": "https://ats-business-hub.github.io/toushi-fx-nyumon/"}, {"@type": "ListItem", "position": 2, "name": "FX", "item": "https://ats-business-hub.github.io/toushi-fx-nyumon/categories/fx/"}, {"@type": "ListItem", "position": 3, "name": "EA（自動売買）とは？有名なFX手法をルール化した参考ツールMethodKitの紹介", "item": "https://ats-business-hub.github.io/toushi-fx-nyumon/articles/fx-ea-methodkit/"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "EA（自動売買）とは？有名なFX手法をルール化した参考ツールMethodKitの紹介", "description": "EA（自動売買）の仕組みとバックテストの限界を整理し、運営者が販売するMethodKit（よく知られたFX手法をルール化した参考用のツール）を紹介します。店頭FXは元本も利益も保証されず、証拠金を上回る損失があり得ます。特定の商品の購入を勧めるものではありません。", "inLanguage": "ja", "mainEntityOfPage": "https://ats-business-hub.github.io/toushi-fx-nyumon/articles/fx-ea-methodkit/", "author": {"@type": "Organization", "name": "はじめての投資・FX入門", "url": "https://ats-business-hub.github.io/toushi-fx-nyumon/"}, "publisher": {"@type": "Organization", "name": "はじめての投資・FX入門", "url": "https://ats-business-hub.github.io/toushi-fx-nyumon/"}, "datePublished": "2026-11-29", "dateModified": "2026-11-29", "image": "https://ats-business-hub.github.io/toushi-fx-nyumon/ogp.png"}</script>
   <!-- seo-inject:end -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "損切りの価格で必ず決済されますか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。急変や窓開けのときは、指定どおりに決まらないことがあります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "テスターとライブ口座は同じですか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "同じとは限りません。スプレッドの考え方は「スプレッドとスワップ」もご覧ください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "特定の通貨ペアや設定はありますか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ありません。特定の通貨ペアや設定、売買のタイミングはすすめていません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "時間帯を使うEAで、最初に確認することは。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ブローカーのサーバー時刻（GMTオフセット）と夏時間ルールです。ずれていると、レンジや決済の時刻もずれます。"
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -63,6 +103,7 @@
       </header>
       <div class="measure">
         <p class="pr-notice"><strong>広告（PR）。</strong>本記事で紹介するMethodKitは、運営者が販売している商品です。リンク経由で購入があった場合、その売上は運営者の収入になります。特定の商品の購入や、いま買う・いま売るといった判断を勧めるものではありません。店頭FXは、元本も利益も保証されず、証拠金を上回る損失が出ることがあります。 記事の作成方針は<a href="../../editorial/">編集方針</a>をご覧ください。</p>
+        <p class="pr-notice"><strong>先に答え。</strong>EA（エキスパートアドバイザー）は、MT5やMT4の上で、決めたルールに従って発注や決済などを自動で行うプログラムです。EAは、ルールに書かれていない状況（急変、通信の切断、ブローカー側の条件変更など）を自分で判断してはくれません。過去のデータで動きを確認するバックテストにも限界があり、過去の結果は将来の結果を保証するものではありません。店頭FXは、証拠金を上回る損失が出ることがあり、元本も利益も保証されない取引です。EAを使っても、この点は変わりません。</p>
         <div class="article-body">
           <p>この記事では、EA（自動売買）の仕組みとバックテストの限界を整理したうえで、運営者が作成したEA集「MethodKit」を紹介します。</p>
           <p>店頭FXは、少ない証拠金で大きな建玉を持てる一方、証拠金を上回る損失が出ることがあり、元本も利益も保証されない取引です。EAを使っても、この点は変わりません。本記事は一般的な情報提供であり、個別の投資判断を助言するものではありません。</p>
