@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FXのロング・ショートとは？買いポジションと売りポジションの違いと差金決済の計算方法｜はじめての投資・FX入門</title>
+  <meta name="description" content="FXのロングは通貨を買って保有する買いポジション、ショートは通貨を売り建てて保有する売りポジションです。ポジションを持つ状態と決済の仕組み、差金決済の計算例、売りから始めた場合の値動きと損益の関係を、金融先物取引業協会の解説をもとに整理します。">
+  <meta name="robots" content="index,follow">
+  <meta property="og:title" content="FXのロング・ショートとは？買いポジションと売りポジションの違いと差金決済の計算方法｜はじめての投資・FX入門">
+  <meta property="og:description" content="FXのロングは通貨を買って保有する買いポジション、ショートは通貨を売り建てて保有する売りポジションです。ポジションを持つ状態と決済の仕組み、差金決済の計算例、売りから始めた場合の値動きと損益の関係を、金融先物取引業協会の解説をもとに整理します。">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://ats-business-hub.github.io/toushi-fx-nyumon/articles/fx-long-short-position/">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "FXは売りから始めることもできますか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "できます。通貨を売り建てて保有する売りポジション（ショート）を作り、その後に買い注文で決済します。価格が下がれば利益になり、上がれば損失になります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ノーポジションとはどういう意味ですか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "保有しているポジションがない状態です。持っていたポジションをすべて反対売買で決済すると、スクエアまたはノーポジションになります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ロングを持つとドルの現金を受け取りますか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "FXは差金決済で、元本に相当するお金の受け渡しをせず、売買の差額をやり取りするのが基本です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ロングとショートのどちらが安全ですか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "どちらも予想と反対に為替が動けば損失が出ます。売りから始める取引も、買いから始める取引も、安全な取引というわけではありません。"
+      }
+    }
+  ]
+}
+  <\/script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-desktop">
+      <div class="header-inner">
+        <a class="brand" href="../../">
+          <span class="mark">投</span>
+          <span class="brand-text">
+            <span class="brand-name">はじめての投資・FX入門</span>
+            <span class="brand-tag">仕組みとリスクを先に整理する</span>
+          </span>
+        </a>
+        <label class="nav-toggle" for="nav-check" aria-label="メニューを開く"><span></span></label>
+      </div>
+      <input type="checkbox" id="nav-check">
+      <nav class="site-nav" aria-label="主要">
+        <ul>
+          <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/nisa/">新NISAの基礎</a></li>
+          <li><a href="../../categories/stock/">株と口座</a></li>
+          <li><a href="../../categories/fx/">FX</a></li>
+          <li><a href="../../categories/risk-tax/">リスクと税金</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../editorial/">編集方針</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  
+  <main>
+    <article class="wrap">
+      <header class="article-header measure">
+        <nav class="crumbs" aria-label="パンくず"><a href="../../">トップ</a> ／ <a href="../../categories/fx/">FX</a> ／ FXのロング・ショートとは？買いポジションと売りポジションの違いと差金決済の計算方法</nav>
+        <p class="kicker">FX</p>
+        <h1>FXのロング・ショートとは？買いポジションと売りポジションの違いと差金決済の計算方法</h1>
+        <p class="meta">公開日（サイト原稿）：2026-12-30　記述の基準日：2026-12-30</p>
+      </header>
+      <div class="measure">
+        <p class="pr-notice"><strong>広告（PR）について。</strong>本記事には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）リンクが含まれます。リンク経由で申し込みや利用があった場合、運営者が紹介料を受け取ることがあります。リンクはテキストのみです。就職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。各サービスの対象条件・成果地点・料金は、申し込み前に公式ページで確認してください。 記事の作成方針は<a href="../../editorial/">編集方針</a>をご覧ください。</p>
+        <p class="pr-notice"><strong>先に答え。</strong><strong>FXのロング（買いポジション）は通貨を買って決済せずに保有している状態、ショート（売りポジション）は通貨を売り建てて決済せずに保有している状態です。</strong>ロングは買ったときより価格が上がれば利益、ショートは売ったときより価格が下がれば利益になります。反対に動いた場合は損失です。</p>
+        <div class="article-body">
+          <p><strong>FXのロング（買いポジション）は通貨を買って決済せずに保有している状態、ショート（売りポジション）は通貨を売り建てて決済せずに保有している状態です。</strong>ロングは買ったときより価格が上がれば利益、ショートは売ったときより価格が下がれば利益になります。反対に動いた場合は損失です。</p>
+<h2>ポジションに関する基本用語</h2>
+<p>金融先物取引業協会は、ポジションを「取引約定後に反対売買されないまま残っている未決済分」と説明しています。</p>
+<table>
+<thead>
+<tr>
+<th>用語</th>
+<th>意味</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ポジション（建玉）</td>
+<td>約定した後、まだ決済していない取引</td>
+</tr>
+<tr>
+<td>ロングポジション</td>
+<td>買いポジション。通貨を買って保有している状態</td>
+</tr>
+<tr>
+<td>ショートポジション</td>
+<td>売りポジション。通貨を売り建てて保有している状態</td>
+</tr>
+<tr>
+<td>ポジションを建てる</td>
+<td>新しく注文を約定させてポジションを持つこと</td>
+</tr>
+<tr>
+<td>反対売買</td>
+<td>持っているポジションと反対の売買をして決済すること</td>
+</tr>
+<tr>
+<td>スクエア（ノーポジション）</td>
+<td>ポジションを反対売買して、保有がない状態にすること</td>
+</tr>
+</tbody>
+</table>
+<p>ロングを決済するときは売り注文、ショートを決済するときは買い注文を出します。同じ売り注文でも、ロングの決済なのか、新しくショートを建てる注文なのかで意味が違うため、発注画面で新規か決済かを確認しましょう。</p>
+<h2>決済は差額だけをやり取りする差金決済</h2>
+<p>FXの主な決済方法は差金決済です。差金決済とは、元本に相当するお金の受け渡しをせず、買い付けた金額と売り付けた金額の差額をやり取りする決済です。</p>
+<p>協会は次の例を示しています。1ドル＝100円のときに1万ドルを買い、1ドル＝110円になったときに反対売買で決済すると、受け渡されるのは次の金額です。</p>
+<ul>
+<li>（110円－100円）×10,000通貨＝100,000円</li>
+</ul>
+<p>為替が予想と反対に動いた場合は、差額が損失になります。以下は、同じ1ドル＝100円、1万通貨で考えた計算例です。スプレッド、手数料、スワップポイントは含めていません。</p>
+<table>
+<thead>
+<tr>
+<th>ポジション</th>
+<th>決済時が102円</th>
+<th>決済時が98円</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100円でロング</td>
+<td>（102－100）×10,000＝20,000円の利益</td>
+<td>（98－100）×10,000＝20,000円の損失</td>
+</tr>
+<tr>
+<td>100円でショート</td>
+<td>（100－102）×10,000＝20,000円の損失</td>
+<td>（100－98）×10,000＝20,000円の利益</td>
+</tr>
+</tbody>
+</table>
+<p>実際の取引では、買うときの価格と売るときの価格に差（スプレッド）があります。詳しくは<a href="../../articles/fx-bid-ask-mikata/">FXのBid（売値）とAsk（買値）の見方。買うとき・売るときに使う価格とスプレッドの関係</a>、値幅の単位は<a href="../../articles/fx-pips-soneki/">FXのpipsと損益の計算。注文の前に、1pips動いたらいくら増減するかを確かめる</a>をご覧ください。</p>
+<h2>ポジションを持ち続けるときのリスク</h2>
+<p>ポジションを保有している間も為替相場は動き、評価損益が変わります。FXでは、預けた証拠金より大きな金額の取引ができるレバレッジがあり、個人の場合は最大25倍です。予想と反対に動くと、レバレッジをかけない場合より損失が大きくなります。急激な相場変動のときは、ロスカットが十分に機能せず、証拠金を上回る損失が生じることもあります。</p>
+<p>また、ポジションを保有すると、2つの通貨の金利差などに応じてスワップポイントの受け取りまたは支払いが発生します。スワップポイントは市場金利の変化に応じて変わり、受け取りと支払いの方向が逆転することもあります。</p>
+<h2>注文する前に確認すること</h2>
+<ol>
+<li>新規の注文か、決済の注文かを確認する</li>
+<li>買う（ロング）のか、売る（ショート）のかを確認する</li>
+<li>通貨ペアと取引数量を確認する</li>
+<li>想定と反対に動いたときの損失額を計算しておく</li>
+<li>損切りに使う逆指値注文などを設定するかを決める</li>
+</ol>
+<p>逆指値注文は、現在より不利なレートを指定する注文で、損失をあらかじめ限定する場合などに使います。ただし、急変時には指定したレートと異なる価格で約定することもあります。同じ通貨ペアでロングとショートを同時に持つ方法については<a href="../../articles/fx-ryodate-kessai/">FXの両建てと決済の順番は、口座の設定と取引ルールで先に確認する</a>で説明しています。</p>
+<h2>FXの取引ルールや本を調べる窓口の例（広告）</h2>
+<p><strong>広告（PR）。</strong>FXの取引ルールを確認する窓口の一例として<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCH+GDF8R6+1WP2+69WPU" target="_blank" rel="sponsored nofollow noopener noreferrer">DMM FX</a>、FXの基本を学ぶ本を探す窓口の一例として<a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788795&amp;pid=892751839&amp;vc_url=https%3A%2F%2Fhonto.jp%2F" target="_blank" rel="sponsored nofollow noopener noreferrer">honto</a><img class="aff-beacon" src="https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3788795&amp;pid=892751839" width="1" height="1" alt="" loading="lazy">があります。特定のサービスを勧めるものではなく、利益を保証するものではありません。FXは元本や利益が保証されず、証拠金を上回る損失が生じるおそれがあります。最新の条件は公式サイトでご確認ください。</p>
+<h2>よくある質問</h2>
+<p><strong>FXは売りから始めることもできますか。</strong> できます。通貨を売り建てて保有する売りポジション（ショート）を作り、その後に買い注文で決済します。価格が下がれば利益になり、上がれば損失になります。</p>
+<p><strong>ノーポジションとはどういう意味ですか。</strong> 保有しているポジションがない状態です。持っていたポジションをすべて反対売買で決済すると、スクエアまたはノーポジションになります。</p>
+<p><strong>ロングを持つとドルの現金を受け取りますか。</strong> FXは差金決済で、元本に相当するお金の受け渡しをせず、売買の差額をやり取りするのが基本です。</p>
+<p><strong>ロングとショートのどちらが安全ですか。</strong> どちらも予想と反対に為替が動けば損失が出ます。売りから始める取引も、買いから始める取引も、安全な取引というわけではありません。</p>
+<h2>まとめ</h2>
+<ul>
+<li>ロングは買いポジション、ショートは売りポジション</li>
+<li>ロングは売り、ショートは買いで反対売買して決済する</li>
+<li>FXは売買の差額をやり取りする差金決済が基本</li>
+<li>どちらのポジションでも損失が出る可能性があり、証拠金を超えることもある</li>
+</ul>
+<h2>確認した公式資料（2026-12-30）</h2>
+<ul>
+<li><a href="https://www.ffaj.or.jp/learning/?p=13" target="_blank" rel="noopener noreferrer">金融先物取引業協会「取引スキーム」</a></li>
+<li><a href="https://www.ffaj.or.jp/learning/?p=31" target="_blank" rel="noopener noreferrer">金融先物取引業協会「FX取引に係る主なリスク」</a></li>
+</ul>
+        </div>
+        <p class="hub-back"><a href="../../matome/fx/">まとめ：FX</a></p>
+        <p class="article-endnote">本記事は一般的な情報提供です。税務助言、投資助言、特定の商品・業者・求人の推奨ではありません。制度やサービス内容は変わることがあります。最新の公式情報を確認してください。就職、収入、税負担の軽減、投資の利益、最安値などは保証できません。</p>
+        <section class="related"><h2>関連する記事</h2><ul><li><a href="../../articles/fx-spread-swap/">FXのスプレッドとスワップは、どこを公式で確認するか</a></li><li><a href="../../articles/fx-losscut-ijiritsu/">FXの証拠金維持率とロスカットは、何を止めて、何を止められないか</a></li><li><a href="../../articles/fx-benkyo-hon/">FXの勉強に役立つ本の選び方</a></li><li><a href="../../articles/fx-koza-kakunin/">FX口座を開く前に、取引単位・取引時間・登録情報を確認する</a></li></ul></section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul class="footer-nav">
+        <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/nisa/">新NISAの基礎</a></li>
+          <li><a href="../../categories/stock/">株と口座</a></li>
+          <li><a href="../../categories/fx/">FX</a></li>
+          <li><a href="../../categories/risk-tax/">リスクと税金</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../editorial/">編集方針</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+      </ul>
+      <nav class="sister-sites" aria-label="姉妹サイト">
+        <h2>姉妹サイト</h2>
+        <ul>
+        <li><a href="https://ats-business-hub.github.io/jitsumu-guide/">BON ZAM SHIBA｜働く人の実務ガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/travel-yoyaku-guide/">旅の予約ノート</a></li>
+        <li><a href="https://jobs.agtwn.com/">IT転職・社内SEガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/hikari-kaisen-guide/">光回線の申し込み前ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/hoken-sodan-guide/">保険相談の確認ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/online-school-guide/">オンラインスクールの申し込み前ノート</a></li>
+        </ul>
+      </nav>
+      <p>運営：BON ZAM SHIBA　｜　仕組みとリスクを先に整理する</p>
+      <p>記事内のリンクの一部には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）が含まれます。詳細は「プライバシー・広告」をご覧ください。</p>
+      <p>就職、転職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。制度や各サービスの条件は公式情報で確認してください。</p>
+      <p class="small">© 2026 BON ZAM SHIBA</p>
+    </div>
+  </footer>
+</body>
+</html>
