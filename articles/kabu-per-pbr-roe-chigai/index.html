@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PER・PBR・ROEとは？株価の割安・割高を見る指標の計算方法とそれぞれの違い｜はじめての投資・FX入門</title>
+  <meta name="description" content="PER（株価収益率）、PBR（株価純資産倍率）、ROE（株主資本利益率）の意味と計算式を、日本取引所グループの説明に沿って解説します。数値例を使った計算と、指標だけで投資判断をしないための確認点を整理します。">
+  <meta name="robots" content="index,follow">
+  <meta property="og:title" content="PER・PBR・ROEとは？株価の割安・割高を見る指標の計算方法とそれぞれの違い｜はじめての投資・FX入門">
+  <meta property="og:description" content="PER（株価収益率）、PBR（株価純資産倍率）、ROE（株主資本利益率）の意味と計算式を、日本取引所グループの説明に沿って解説します。数値例を使った計算と、指標だけで投資判断をしないための確認点を整理します。">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://ats-business-hub.github.io/toushi-fx-nyumon/articles/kabu-per-pbr-roe-chigai/">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "PERが低い株は必ずお得ですか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PERは利益と比べた株価の水準を示す指標の一つです。PERが低くても、利益の減少や株価の下落によって損失が出ることがあります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "PBRが1倍とはどういう意味ですか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "株価と1株あたり純資産が同じであることを意味します。株価が2,000円で1株あたり純資産も2,000円なら、PBRは1倍です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ROEは株価が上がると変わりますか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ROEは当期純利益と株主資本から計算するため、株価だけでは変わりません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "情報サイトによってPERが違うのはなぜですか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "使っている株価や1株あたり利益の基準が異なることがあります。各サイトの計算方法の説明を確認してください。"
+      }
+    }
+  ]
+}
+  <\/script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-desktop">
+      <div class="header-inner">
+        <a class="brand" href="../../">
+          <span class="mark">投</span>
+          <span class="brand-text">
+            <span class="brand-name">はじめての投資・FX入門</span>
+            <span class="brand-tag">仕組みとリスクを先に整理する</span>
+          </span>
+        </a>
+        <label class="nav-toggle" for="nav-check" aria-label="メニューを開く"><span></span></label>
+      </div>
+      <input type="checkbox" id="nav-check">
+      <nav class="site-nav" aria-label="主要">
+        <ul>
+          <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/nisa/">新NISAの基礎</a></li>
+          <li><a href="../../categories/stock/">株と口座</a></li>
+          <li><a href="../../categories/fx/">FX</a></li>
+          <li><a href="../../categories/risk-tax/">リスクと税金</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../editorial/">編集方針</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  
+  <main>
+    <article class="wrap">
+      <header class="article-header measure">
+        <nav class="crumbs" aria-label="パンくず"><a href="../../">トップ</a> ／ <a href="../../categories/stock/">株と口座</a> ／ PER・PBR・ROEとは？株価の割安・割高を見る指標の計算方法とそれぞれの違い</nav>
+        <p class="kicker">株と口座</p>
+        <h1>PER・PBR・ROEとは？株価の割安・割高を見る指標の計算方法とそれぞれの違い</h1>
+        <p class="meta">公開日（サイト原稿）：2027-01-01　記述の基準日：2027-01-01</p>
+      </header>
+      <div class="measure">
+        <p class="pr-notice"><strong>広告（PR）について。</strong>本記事には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）リンクが含まれます。リンク経由で申し込みや利用があった場合、運営者が紹介料を受け取ることがあります。リンクはテキストのみです。就職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。各サービスの対象条件・成果地点・料金は、申し込み前に公式ページで確認してください。 記事の作成方針は<a href="../../editorial/">編集方針</a>をご覧ください。</p>
+        <p class="pr-notice"><strong>先に答え。</strong><strong>PERは株価が1株あたり利益の何倍か、PBRは株価が1株あたり純資産の何倍かを示す指標です。ROEは、企業が株主資本を使ってどれだけ効率よく利益を上げたかを示します。</strong>PERとPBRは株価と比べる指標、ROEは企業の収益性を見る指標という違いがあります。</p>
+        <div class="article-body">
+          <p><strong>PERは株価が1株あたり利益の何倍か、PBRは株価が1株あたり純資産の何倍かを示す指標です。ROEは、企業が株主資本を使ってどれだけ効率よく利益を上げたかを示します。</strong>PERとPBRは株価と比べる指標、ROEは企業の収益性を見る指標という違いがあります。</p>
+<h2>3つの指標の計算式</h2>
+<p>日本取引所グループの株価検索の説明では、それぞれの指標を次のように定義しています。</p>
+<table>
+<thead>
+<tr>
+<th>指標</th>
+<th>名称</th>
+<th>計算式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PER</td>
+<td>株価収益率</td>
+<td>株価÷1株あたり利益</td>
+</tr>
+<tr>
+<td>PBR</td>
+<td>株価純資産倍率</td>
+<td>株価÷1株当たり株主資本（純資産）</td>
+</tr>
+<tr>
+<td>ROE</td>
+<td>株主資本利益率</td>
+<td>当期純利益÷｛（前期末株主資本＋当期末株主資本）÷2｝×100</td>
+</tr>
+</tbody>
+</table>
+<p>PERとPBRは「倍」、ROEは「％」で表されます。</p>
+<h2>PER：株価と利益を比べる</h2>
+<p>例えば、株価が2,000円、1株あたり利益が100円なら、PERは20倍です。別の会社の株価が同じく2,000円で、1株あたり利益が200円なら、PERは10倍になります。</p>
+<p>日本取引所グループは、PERが高いほど利益に比べて株価が割高であることを示し、低いほど株価が相対的に低いことを示すと説明しています。ただし、これは利益と株価の関係を表す一つの見方です。PERが低いことだけで、その株を買えば利益が出るわけではありません。</p>
+<h2>PBR：株価と純資産を比べる</h2>
+<p>例えば、株価が2,000円、1株あたり純資産が1,600円なら、PBRは1.25倍です。1株あたり純資産が2,500円なら、PBRは0.8倍です。</p>
+<p>PBRは、株価と株主資本（ストック）の関係を表します。PERが利益という一定期間の成果と比べるのに対し、PBRは企業に蓄積された株主資本と比べる点が異なります。</p>
+<h2>ROE：資本を使ってどれだけ利益を上げたか</h2>
+<p>例えば、当期純利益が110億円、前期末の株主資本が1,000億円、当期末の株主資本が1,200億円なら、株主資本の平均は1,100億円です。ROEは110億円÷1,100億円×100＝10％になります。</p>
+<p>ROEの計算には株価を使いません。株価が日々変わっても、同じ決算の数値を使っている間はROEが変わらないのはこのためです。</p>
+<h2>同じ銘柄でも表示される数値が違うことがある</h2>
+<p>指標を比べるときは、どの時点の株価と、どの決算の数値を使っているかを確認してください。日本取引所グループの株価検索サイトでは、PERの計算に決算短信の実績の一株利益と前日終値を使い、PBRの計算に決算短信の実績の一株当たり株主資本と前日終値を使っています。ROEには決算短信の実績値を使っています。</p>
+<p>別の情報サービスで異なる数値が出ている場合は、計算に使った利益や株価の基準日をそれぞれの説明で確認しましょう。決算短信の読み方は<a href="../../articles/kessan-hon-erabi/">決算書・決算短信の読み方を学ぶ本の選び方</a>、銘柄情報を調べる資料は<a href="../../articles/shikiho-data-hon/">会社四季報や業界地図など、銘柄を調べるデータ本の選び方と使い方</a>で紹介しています。</p>
+<h2>指標を確認する順番</h2>
+<ol>
+<li>企業の決算短信で、売上や利益、株主資本の変化を確認する。</li>
+<li>PER、PBR、ROEがどの決算期の数値に基づくかを確認する。</li>
+<li>同じ業種の企業や、同じ企業の過去の数値と比べる場合は、計算の基準をそろえる。</li>
+<li>指標が変化した理由が、株価の変化なのか、利益や純資産の変化なのかを分けて考える。</li>
+<li>実際に注文する場合は、売買単位や必要な資金も確認する。東証の内国株の売買単位は<a href="../../articles/kabu-baibai-tani/">株の売買単位とは。東証の内国株は100株単位で取引され、単元株式数と売買単位の関係を確認する</a>を参照してください。</li>
+</ol>
+<p>株式投資では、指標が割安に見える銘柄でも株価が下がり、損失が出ることがあります。指標は企業を調べる入口として使い、複数の情報を合わせて判断してください。</p>
+<h2>株式投資を学ぶ本と証券会社の例（広告）</h2>
+<p><strong>広告（PR）。</strong>株価指標や決算の読み方を学ぶ本を探す窓口の一例として<a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788795&amp;pid=892751841&amp;vc_url=https%3A%2F%2Fwww.kinokuniya.co.jp%2F" target="_blank" rel="sponsored nofollow noopener noreferrer">紀伊國屋書店</a><img class="aff-beacon" src="https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3788795&amp;pid=892751841" width="1" height="1" alt="" loading="lazy">、株式取引を行う証券会社の一例として<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCL+325AS2+1WP2+15QP82" target="_blank" rel="sponsored nofollow noopener noreferrer">DMM株</a>があります。株式投資には元本割れのリスクがあります。取引条件は各公式サイトで確認してください。</p>
+<h2>よくある質問</h2>
+<p><strong>PERが低い株は必ずお得ですか。</strong> PERは利益と比べた株価の水準を示す指標の一つです。PERが低くても、利益の減少や株価の下落によって損失が出ることがあります。</p>
+<p><strong>PBRが1倍とはどういう意味ですか。</strong> 株価と1株あたり純資産が同じであることを意味します。株価が2,000円で1株あたり純資産も2,000円なら、PBRは1倍です。</p>
+<p><strong>ROEは株価が上がると変わりますか。</strong> ROEは当期純利益と株主資本から計算するため、株価だけでは変わりません。</p>
+<p><strong>情報サイトによってPERが違うのはなぜですか。</strong> 使っている株価や1株あたり利益の基準が異なることがあります。各サイトの計算方法の説明を確認してください。</p>
+<h2>まとめ</h2>
+<ul>
+<li>PERは株価を1株あたり利益で割った値</li>
+<li>PBRは株価を1株あたり純資産で割った値</li>
+<li>ROEは株主資本に対してどれだけ純利益を上げたかを示す値</li>
+<li>指標を比べるときは株価と決算数値の基準をそろえ、一つの指標だけで判断しない</li>
+</ul>
+<p>制度や手続きの最新の条件は、この下に記載した公式サイトで確認してください。</p>
+<h2>確認した公式案内（2027-01-01）</h2>
+<ul>
+<li><a href="https://port.jpx.co.jp/jpxhp/portdocs/beginner_a_02.html" target="_blank" rel="noopener noreferrer">日本取引所グループ「株価検索 -はじめての方へ-」</a></li>
+</ul>
+        </div>
+        <p class="hub-back"><a href="../../matome/kabu-koza/">まとめ：株・証券口座・新NISA</a></p>
+        <p class="article-endnote">本記事は一般的な情報提供です。税務助言、投資助言、特定の商品・業者・求人の推奨ではありません。制度やサービス内容は変わることがあります。最新の公式情報を確認してください。就職、収入、税負担の軽減、投資の利益、最安値などは保証できません。</p>
+        <section class="related"><h2>関連する記事</h2><ul><li><a href="../../articles/koza-kaisetsu-honnin/">証券口座を開く前に確認する、本人確認とマイナンバーの扱い</a></li><li><a href="../../articles/koza-heiyo-kangaekata/">特定口座・一般口座・NISA口座を併用するときの整理</a></li><li><a href="../../articles/chumon-shurui/">株式の注文種類（成行・指値・逆指値）と、約定しないときに見ること</a></li><li><a href="../../articles/shinyo-torihiki-chui/">信用取引を始める前に知っておく、保証金と追証の考え方</a></li></ul></section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul class="footer-nav">
+        <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/nisa/">新NISAの基礎</a></li>
+          <li><a href="../../categories/stock/">株と口座</a></li>
+          <li><a href="../../categories/fx/">FX</a></li>
+          <li><a href="../../categories/risk-tax/">リスクと税金</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../editorial/">編集方針</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+      </ul>
+      <nav class="sister-sites" aria-label="姉妹サイト">
+        <h2>姉妹サイト</h2>
+        <ul>
+        <li><a href="https://ats-business-hub.github.io/jitsumu-guide/">BON ZAM SHIBA｜働く人の実務ガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/travel-yoyaku-guide/">旅の予約ノート</a></li>
+        <li><a href="https://jobs.agtwn.com/">IT転職・社内SEガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/hikari-kaisen-guide/">光回線の申し込み前ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/hoken-sodan-guide/">保険相談の確認ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/online-school-guide/">オンラインスクールの申し込み前ノート</a></li>
+        </ul>
+      </nav>
+      <p>運営：BON ZAM SHIBA　｜　仕組みとリスクを先に整理する</p>
+      <p>記事内のリンクの一部には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）が含まれます。詳細は「プライバシー・広告」をご覧ください。</p>
+      <p>就職、転職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。制度や各サービスの条件は公式情報で確認してください。</p>
+      <p class="small">© 2026 BON ZAM SHIBA</p>
+    </div>
+  </footer>
+</body>
+</html>
